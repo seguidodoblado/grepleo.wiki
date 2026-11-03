@@ -1,0 +1,19 @@
+# Solución de problemas
+
+| Síntoma | Causa y solución |
+|---|---|
+| «Falta el token de Apify» | Aún no hay token. Añádelo en **Preferencias** y pulsa **Comprobar conexión**. |
+| «No hay un llavero disponible» | Falta un servicio de secretos. Instala y arranca GNOME Keyring (`gnome-keyring`) o KWallet e inicia sesión de nuevo. |
+| «El token de Apify no es válido» (401) | Token mal copiado o revocado. Copia uno nuevo desde *Settings → API & Integrations* de Apify. |
+| Error 402 o «sin saldo» | Se agotó el crédito mensual del plan. Espera al siguiente ciclo o amplía el plan en Apify. |
+| «Apify limita las peticiones» (429) | Demasiadas búsquedas seguidas. Espera un poco. |
+| «La búsqueda tardó demasiado» (408) | Apify cortó la ejecución. Reduce las ofertas por fuente o repite la búsqueda. |
+| Una fuente no devuelve nada | Los Actors son de la comunidad y pueden cambiar o dejar de funcionar. Prueba las otras fuentes y mira el Actor en Apify. |
+| Casi todo sale «?» en InfoJobs | Es normal: InfoJobs solo da ficha resumida, sin descripción completa. |
+| El encaje no refleja una oferta que sí encaja | La evaluación es por palabras. Añade sinónimos con `|` al requisito (`CRM|Salesforce`). |
+| El panorama sale vacío | No hay ofertas con descripción completa en la muestra; incluye Indeed o LinkedIn. |
+| Abre en inglés o en español sin querer | **Preferencias → Idioma**, y reinicia (se hace solo al aceptar). |
+| Tema o iconos raros | **Preferencias → Tema** (Sistema, Claro, Oscuro). |
+
+Para informar de un fallo, abre un [issue](https://github.com/seguidodoblado/grepleo/issues) con la versión
+(**Acerca de Grepleo**) y el mensaje. No pegues tu token. Ver también: [Guía de uso](es-01-5-guia-uso).

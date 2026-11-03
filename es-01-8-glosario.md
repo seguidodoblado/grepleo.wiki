@@ -1,0 +1,18 @@
+# Glosario
+
+| Término | Significado |
+|---|---|
+| **Actor** | Programa en la nube de Apify que extrae datos de un sitio. Grepleo usa Actors de la comunidad para InfoJobs, Indeed y LinkedIn. |
+| **Apify** | Plataforma donde se ejecutan los Actors; se paga por uso y el plan gratuito da 5 $ al mes. |
+| **Token** | Clave personal de Apify. Grepleo la guarda en el llavero del sistema. |
+| **Perfil** | Tus criterios: requisitos, experiencia, estudios, idiomas, salario, modalidad y ubicación. |
+| **Imprescindible / deseable** | Requisito que debe aparecer (pesa más) / que suma si aparece. |
+| **Sinónimos** | Otras formas de nombrar un requisito, separadas por `\|` (`Power BI\|PBI`). |
+| **Tipo de oferta** | Etiqueta tuya (por ejemplo «Data PO») que se asigna por palabras clave. |
+| **✓ / ✗ / ?** | Cumple / no cumple / no se puede saber. |
+| **Encaje** | Resumen de la evaluación: Alto, Medio, Bajo o Sin datos. |
+| **Ficha resumida** | Oferta sin descripción completa; no cuenta en contra. |
+| **Panorama** | Recuento de requisitos y conclusiones sobre la muestra con descripción completa. |
+| **Tope de gasto** | Máximo en dólares por búsqueda, repartido entre las fuentes. |
+| **Llavero** | Servicio del sistema (GNOME Keyring, KWallet) donde se guardan secretos. |
+| **CEFR (A1–C2)** | Escala de niveles de idioma del Marco Común Europeo. |
