@@ -43,7 +43,7 @@ From top to bottom:
 ## Overview
 Bars with the most requested requirements **over offers with a full description only**, and below them conclusions
 written by counting: the most requested, the nice-to-haves of your profile that no offer mentions, the fit distribution, how many offers are remote and
-how many publish a salary. Between the bars and the conclusions, two cards computed in the background: a red gradient one, **What you lack most often** (what your offers ask for and you do not cover), and a green one, **Your strengths** (what you already have and they ask for most), with a bar and the number of offers per item.
+how many publish a salary. Between the bars and the conclusions, two cards computed in the background: a red gradient one, **What you lack most often** (what your offers ask for and you do not cover), and a green one, **Your strengths** (what you already have and they ask for most), with a bar and the number of offers per item. At the bottom, in a blue information box, the conclusions about the sample with the first one highlighted.
 ## Profile editor
 Name, who you are, years of experience, studies (Not specified, Vocational, Degree, Master), languages with level
 A1–C2, minimum gross annual salary, **hard skills** and **soft skills** (each with its must-haves and nice-to-haves, in two columns), what you'd rather not find, accepted work modes,
