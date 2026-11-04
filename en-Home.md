@@ -1,13 +1,13 @@
 # Grepleo
 
-Desktop application (GTK 4 + PyGObject, Spanish and English interface) that searches jobs on InfoJobs, Indeed and
-LinkedIn and checks which criteria of your profile you meet in each offer.
+Desktop application (GTK 4 + PyGObject, Spanish and English interface) that searches jobs on InfoJobs, Indeed,
+LinkedIn, Tecnoempleo and Michael Page and checks which criteria of your profile you meet in each offer.
 
 ---
 
 ## 🚀 Overview
 
-Grepleo runs a search (position or keywords, location, date) on the three sources at once through
+Grepleo runs a search (position or keywords, location, date) on the four sources at once through
 [Apify](https://apify.com/) Actors, merges repeated offers and evaluates each one against your profile with
 local rules: what you meet (✓), what you don't (✗) and what can't be known (?). It is a personal tool: there is no
 server or account of its own, just your Apify token, and your profile never leaves your computer.
@@ -16,7 +16,7 @@ server or account of its own, just your Apify token, and your profile never leav
 
 ## 🌟 Main features
 
-- **Three sources, one search**, with spending control on Apify (estimate, confirmation and cap).
+- **Four sources, one search**, with spending control on Apify (estimate, confirmation and cap).
 - **Honest criteria**: what can't be checked stays "?" and doesn't count against you.
 - **Several profiles**, saved searches and per-offer state (favourite, applied, discarded).
 - **Overview** of requirements and **export** to HTML and CSV.
@@ -48,9 +48,9 @@ server or account of its own, just your Apify token, and your profile never leav
 
 ## 🌐 Third-party services
 
-Offers are fetched with **community Actors** from Apify that access InfoJobs, Indeed and LinkedIn. Those sites
+Offers are fetched with **community Actors** from Apify that access InfoJobs, Indeed, LinkedIn and Tecnoempleo. Those sites
 restrict automated access in their terms of use; use is personal and the responsibility of whoever runs it, and
-the Actors may stop working without notice.
+the Actors may stop working without notice. **Michael Page** is read directly from its public website on your computer, without Apify or any cost.
 
 ---
 

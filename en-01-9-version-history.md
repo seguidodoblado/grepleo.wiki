@@ -6,7 +6,7 @@ The full detail is in the repository's [`CHANGELOG.md`](https://github.com/segui
 
 First version (0.1.0), not yet released:
 
-- Search on InfoJobs, Indeed and LinkedIn with Apify Actors, with repeated offers merged.
+- Search on InfoJobs, Indeed, LinkedIn and Tecnoempleo with Apify Actors and on Michael Page read directly from its website, with repeated offers merged.
 - Profiles and criteria evaluation with local rules (✓, ✗, ?, High, Medium or Low fit).
 - Requirements overview and computed conclusions.
 - Saved searches, per-offer state and a local database.

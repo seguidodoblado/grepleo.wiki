@@ -1,13 +1,13 @@
 # Grepleo
 
-Aplicación de escritorio (GTK 4 + PyGObject, interfaz en español e inglés) que busca empleo en InfoJobs, Indeed y
-LinkedIn y comprueba qué criterios de tu perfil cumples en cada oferta.
+Aplicación de escritorio (GTK 4 + PyGObject, interfaz en español e inglés) que busca empleo en InfoJobs, Indeed,
+LinkedIn, Tecnoempleo y Michael Page y comprueba qué criterios de tu perfil cumples en cada oferta.
 
 ---
 
 ## 🚀 Visión general
 
-Grepleo lanza una búsqueda (puesto o palabras clave, ubicación, fecha) en las tres fuentes a la vez mediante
+Grepleo lanza una búsqueda (puesto o palabras clave, ubicación, fecha) en las cuatro fuentes a la vez mediante
 Actors de [Apify](https://apify.com/), une las ofertas repetidas y evalúa cada una frente a tu perfil con reglas
 locales: qué cumples (✓), qué no (✗) y qué no se puede saber (?). Es una herramienta personal: no hay servidor ni
 cuenta propia, solo tu token de Apify, y tu perfil no sale del equipo.
@@ -16,7 +16,7 @@ cuenta propia, solo tu token de Apify, y tu perfil no sale del equipo.
 
 ## 🌟 Características principales
 
-- **Tres fuentes, una búsqueda**, con control del gasto en Apify (estimación, confirmación y tope).
+- **Cuatro fuentes, una búsqueda**, con control del gasto en Apify (estimación, confirmación y tope).
 - **Criterios con honestidad**: lo que no se puede comprobar queda como «?» y no cuenta en tu contra.
 - **Varios perfiles**, búsquedas guardadas y estado por oferta (favorita, postulada, descartada).
 - **Panorama** de requisitos y **exportación** a HTML y CSV.
@@ -48,9 +48,10 @@ cuenta propia, solo tu token de Apify, y tu perfil no sale del equipo.
 
 ## 🌐 Servicios de terceros
 
-Las ofertas se obtienen con **Actors de la comunidad** de Apify que acceden a InfoJobs, Indeed y LinkedIn. Esos
+Las ofertas se obtienen con **Actors de la comunidad** de Apify que acceden a InfoJobs, Indeed, LinkedIn y Tecnoempleo. Esos
 sitios restringen el acceso automatizado en sus condiciones de uso; el uso es personal y responsabilidad de quien
-lo lanza, y los Actors pueden dejar de funcionar sin aviso.
+lo lanza, y los Actors pueden dejar de funcionar sin aviso. **Michael Page** se lee directamente de su web pública desde tu
+equipo, sin Apify ni coste.
 
 ---
 

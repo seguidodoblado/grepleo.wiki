@@ -8,8 +8,8 @@
 
 ## Creating a profile
 
-- **Must-haves**: one requirement per line. Synonyms are separated with `|`: `Power BI|powerbi|PBI`.
-- **Nice-to-haves**: one requirement per line; they add up, but their absence doesn't rule an offer out.
+- **Hard skills**, with **Must-haves** (one requirement per line; synonyms are separated with `|`: `Power BI|powerbi|PBI`) and **Nice-to-haves** (they add up, but their absence doesn't rule an offer out).
+- **Soft skills** (leadership, teamwork, communication…), also with their must-haves and nice-to-haves. They score like the technical ones, but appear in their own group in the offer panel.
 - **I'd rather not find**: what subtracts (for example `on-call`).
 - **Years of experience**, **studies** (Not specified, Vocational, Degree, Master) and **languages** with level A1–C2
   (`English C1, French B1`).
@@ -26,6 +26,12 @@ offers are re-evaluated instantly.
 - **Offers per source** go from 5 to 500 (50 by default). **Date** and **Remote only** apply to every source.
 - The **estimated cost** is shown below the form. Above $0.25 confirmation is requested.
 - If a source fails (token, balance, Apify limit or the Actor itself), the others carry on and you are told.
+- **New offers only** (on by default): if you repeat a search with the same words, location, "Remote only" and
+  sources, Grepleo asks only for what has been published since last time and adds it to what you already had, so it
+  spends less on Apify. It uses the shortest date window that covers the elapsed time (24 hours, a week or two
+  weeks); if more time has passed, it runs a full search. If you already chose a shorter date, yours wins. When it
+  finishes it says how many offers are new. Offers older than 60 days are dropped from the list, except favourites
+  and applied ones. Untick it to ask for everything again.
 - **Save** keeps the search under a name to repeat it; the last search is restored on startup.
 
 ## Reading the results
@@ -33,12 +39,14 @@ offers are re-evaluated instantly.
 - **✓** the criterion is met, **✗** it isn't, **?** it can't be known (the offer doesn't say, or it is a summary card).
 - **High fit**: scores high and no must-have is missing. **Medium** and **Low** by the rest. **No data**: nothing to check.
 - A **summary card** (InfoJobs) has no full description: its requirements stay "?" and don't count against you.
-- Mark each offer as **Favourite**, **Applied** or **Discarded**; by default active ones (not discarded) are shown.
+- Mark each offer as **Favourite**, **Applied** or **Discarded**; by default the **candidates** (every offer you haven't discarded) are shown.
+- **Tailoring your CV to an offer**: fill in the **Curriculum vitae** section of your profile (or choose a CV you already have), pick the offer and press **Tailor CV**. A window opens with a terminal running your AI CLI (`claude` by default; set it in Preferences with `{prompt}`, for example `codex {prompt}` or `opencode --prompt {prompt}`) with a defined message: tailor your base CV to the offer without inventing anything, in an ATS-friendly format, and write it to `cv-adaptado.md`. When it exists, **Save CV as…** saves it as Markdown or as an `.html` page to print or save as PDF from the browser; **Open folder** opens that offer's folder, where previous versions are kept. The message is edited in Preferences and can be reset. It needs `gir1.2-vte-3.91`.
+- **Follow-up of each offer** (the “Follow-up” and “Notes” tabs of the panel): choose the **process stage** (in progress, final stage, offer received, hired, suspended, rejected or withdrawn), write the **next steps** and record in the **history** every contact, interview, test or exam with its date and details (they can be edited and deleted). With **Remind me on** you pick a day (or “Tomorrow”, “In 3 days”, “In a week”) and when the application opens you are told about the reminders that are due. The “Notes” tab is a free box. Everything saves itself and is not included in the reports. The table shows the stage below the status, marks offers with anything written with an icon (and an alarm when the reminder is due), and the **Open process** and **With notes or follow-up** filters gather them.
 
 ## Overview
 
 It counts the requirements of your catalogue over offers with a full description and writes conclusions: the most
-requested, what nobody asks for, fit distribution, remote and salary. Summary cards are left out of these counts.
+requested, the nice-to-haves of your profile that no offer mentions, fit distribution, remote and salary. Summary cards are left out of these counts.
 
 ## Exporting
 

@@ -17,10 +17,20 @@ Apify's *run-sync-get-dataset-items* API with `maxTotalChargeUsd` as a URL param
 | InfoJobs | `igolaizola/infojobs-scraper` | Summary card only | $0.001 + $0.001 per offer |
 | Indeed | `valig/indeed-jobs-scraper` | Full description | $0.001 + $0.0001 per offer |
 | LinkedIn | `valig/linkedin-jobs-scraper` | Full description | $0.001 + $0.0004 per offer |
+| Tecnoempleo | `blackfalcondata/tecnoempleo-scraper` | Full description, itemised salary and technologies | $0.01 + $0.0015 per offer |
+| Michael Page | *(no Actor: direct read of `michaelpage.es`)* | Full description and sector; salary only as a minimum band | Free |
 
-All three are **community Actors**: they may change or disappear. Prices are those of Apify's free plan at the
+The first four are **community Actors**: they may change or disappear. Prices are those of Apify's free plan at the
 time of writing. Each source fails independently, and Apify errors (401, 402, 403, 404, 408, 429…) are shown with a
 clear message.
+
+**Michael Page is a local source** (`sources/michaelpage.py`): it reads its public website from your computer with `urllib`,
+without Apify, a token or any cost. It requests the result pages (`/jobs?search=…&page=N`, 30 offers per page, up to 4
+pages) and each offer's page (JSON-LD `JobPosting`, 3 requests at a time with a 0.4 s pause), only on routes its
+`robots.txt` allows, and identifies itself as `Grepleo/<version>`. The site requires all words at once and answers 404 when there are no offers: a 404 is treated as “no results” and a comma-separated list is searched term by term. The site does not filter by free-text city, so the
+location is filtered locally (keeping remote offers). The salary is the portal's minimum band (40, 60, 80 thousand…): it is
+shown as “from X €” and does not score the salary criterion. If the list fails, the error is shown; if an offer's page
+fails, the summary is kept and marked as a summary card.
 
 ## Evaluation (`matching.py`)
 
@@ -35,10 +45,44 @@ nice-to-have requirement, what you prefer to avoid, experience, salary, work mod
 - **Fit**: *High* if the score is ≥ 0.75 and no must-have is missing; *Medium* if ≥ 0.45; *Low* otherwise; *No data*
   if nothing could be checked.
 
+## Skills radars (`radar.py`, `ui/radar_view.py`, `ui/radar_panel.py`, `ui/radar_editor.py`)
+
+Each radar compares two polygons on the same 0-to-10 scale: **your level** and **what the offer asks**. A radar's **overlap** is the sum of `min(your level, what it asks)` divided by the sum of what it asks, counting only the axes the offer asks for and that can be known; the **overall overlap** does the same with all radars together.
+
+- **General radar** (`general_radar`): five axes. Technical = one per technical skill in the profile; soft = two per soft skill; experience = your years; languages = your best CEFR level; studies = vocational 3.3, degree 6.7 and master 10. What you set by hand (`Profile.radar`) replaces the calculated value. From the offer: how many requirements from the catalog and the profile it cites, the soft skills it cites, the years it asks, the highest language level and the studies.
+- **Radars by topic** (`Profile.radars`, `topic_radar`): defined by the profile, 3 to 8 elements each. Each element is a term with synonyms and your level (`AWS|amazon web services = 8`). What the offer asks of an element (`term_demand`) comes from its text structured into sections: **10** if it cites it as a requirement or in the title, **7** if it cites it as nice-to-have (under “Se valorará”, “Deseables”, “Nice to have”… or with a mark like “deseable” or “plus” on the same line), **5** if it only mentions it, **0** if it does not appear and **“?”** if the card is a summary and does not cite it.
+- **Propose** (`suggest_radars`): groups the profile's technical skills into Cloud, Languages, Data, Methodologies and tools, and Systems and networks (topics with fewer than three elements are gathered under “Other skills”), and the soft ones apart; must-haves start at 7 and nice-to-haves at 5.
+- They are drawn with Cairo (`python3-gi-cairo`): rings and axes, your polygon with a radial gradient that intensifies towards the edges and the offer's on top, dashed and in its fit colour. A 0 or “?” value is drawn with a minimum radius (`drawn_value`) so the radar is always a complete polygon and does not collapse into a line; the real value stays in the tooltip and in the overlap, and an axis without data carries a hollow circle and “?” in its label.
+
+## Estimated ATS compatibility (`ats.py`)
+
+An ATS (*applicant tracking system*) is the program many companies use to screen CVs before a person reads them. **There is no published success percentage**: each company configures its own. Grepleo computes locally an **explainable estimate** from what those filters usually look at:
+
+| Part | Weight | How it is measured |
+|---|---|---|
+| Keywords | 60 % | The offer's keywords (catalog, soft skills and your profile's requirements that the offer cites) that your CV also cites, weighted by how much the offer asks for them: requirement or title 10, nice-to-have 7, only mentioned 5 (`term_demand`). Not computed with a summary card |
+| Position | 15 % | What share of the words in the offer's title appear in your CV, compared by stem (“ingeniero”, “ingeniera”) |
+| Structure | 25 % | How many standard sections your CV has with content (summary, experience —counts double—, education, languages and skills) |
+
+Then each **knock-out requirement** you do not meet (experience, education if you state it, languages; `knockout_criteria`) multiplies the result by 0.6. The verdict is *likely* from 70 %, *possible* from 45 % and *unlikely* below. The **reliability** is high with a full description and four or more keywords, medium with a full description and few, and low with a summary card.
+
+The text read from your CV is the base CV built from the profile plus, if you uploaded one, the text of your CV (plain text, Markdown, Word and OpenDocument; a PDF is not read). It is shown in the Radar tab with the keywords your CV does not cite, and the percentage and those words are also passed to the AI assistant in `oferta.md`. Everything is local: nothing is sent anywhere.
+
+## AI assistant for the CV (`assistant.py`, `cv.py`, `ui/assistant_window.py`)
+
+It uses no API or Apify: it opens **your own AI CLI** in an embedded terminal (VTE) with your session, like Comic Identify's assistant.
+
+- **Command:** a template with `{prompt}` (`claude {prompt}` by default, also `codex {prompt}` or `opencode --prompt {prompt}`), split with `shlex` and launched from your interactive shell (`$SHELL -ic exec …`) so it finds CLIs that are only on the `PATH` of your `~/.bashrc`. Stored in `settings.json` (`assistant`).
+- **Message:** editable in Preferences (`assistant_prompt`; the default is not frozen). It accepts `{offer}`, `{cv}`, `{upload}` and `{output}`: it asks to tailor the CV to the offer without inventing anything, in one column and with standard ATS sections, and to write `cv-adaptado.md`.
+- **Working folder per offer** (`~/.local/share/grepleo/cv/<offer>/`): `oferta.md` (description and how your profile fits, with the ✓/✗/? criteria), `cv-base.md` (the CV built from the profile: summary, experience, education, languages and skills), `cv-subido.<ext>` (copy of the CV you chose) and the result. The session does not see your projects. The previous result is set aside as `cv-adaptado-<date>.md`.
+- **Result:** the window checks whether `cv-adaptado.md` exists and offers **Save CV as…** (Markdown as is, or self-contained printable HTML via `markdown_to_html`, with all text escaped) and **Open folder**.
+- When the window is closed (or the main one with a session open) the CLI gets SIGHUP when the terminal is destroyed and, if it ignores it, SIGTERM after 1.5 s and SIGKILL after 4 s, only if it is still the leader of the session that launched the terminal.
+- It needs `gir1.2-vte-3.91` (recommended by the package); without it the button says what to install.
+
 ## Local data
 
-- Settings: `~/.config/grepleo/settings.json` (language, theme and maximum spend; default $1).
-- Database: `~/.local/share/grepleo/grepleo.db` (profiles, searches, offers and results).
+- Settings: `~/.config/grepleo/settings.json` (language, theme, maximum spend —default $1— and the offer panel's tab).
+- Database: `~/.local/share/grepleo/grepleo.db` (profiles, searches, offers, results and each offer's follow-up: notes, reminder, stage, next steps and history in the `events` table).
 - The Apify token goes to the **system keyring** (service `grepleo`), never to a file.
 
 ## Spending control
@@ -46,6 +90,17 @@ nice-to-have requirement, what you prefer to avoid, experience, salary, work mod
 Before searching, the cost is estimated from the number of offers per source; above $0.25 confirmation is
 requested. The per-search cap (Preferences, $0.1 to $50) is split across the chosen sources and, when an estimate
 would exceed it, **reduces the number of offers requested** from that source (5 to 500 per source, 50 by default).
+
+## Incremental searches
+
+`incremental.py` decides whether a repeated search can ask for new offers only: the query has to be the same
+(words, location and "Remote only", ignoring case and accents), the chosen sources have to be among those of the
+previous search and the "last search" must have a date. The date window is the shortest one that covers the elapsed
+time, with a margin: "day" up to 22 hours, "week" up to 6 days and "month" up to 13 (which is 14 or 15 days on
+InfoJobs and Indeed); beyond that coverage isn't guaranteed and a full search is run. New offers are merged with
+the stored ones (`merge_jobs` prefers the one with the full description) and those older than 60 days are dropped,
+except favourites and applied ones. The estimated maximum cost doesn't change, because the number of new offers is
+unknown, but the Actors charge per offer returned.
 
 ## Export
 

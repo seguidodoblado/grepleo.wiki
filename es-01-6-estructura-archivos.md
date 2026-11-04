@@ -11,6 +11,14 @@ grepleo/
 │   ├── profiles.py          # Perfil, términos con sinónimos y tipos de oferta
 │   ├── matching.py          # evaluate(): criterios ✓/✗/? y encaje
 │   ├── panorama.py          # Requisitos más pedidos y conclusiones
+│   ├── logsetup.py          # Registro de errores y volcado de hilos con SIGUSR1 (sin GTK)
+│   ├── links.py             # Perfiles profesionales: plataformas, limpieza de direcciones y enlaces del CV (sin GTK)
+│   ├── ats.py               # Estimación de si el CV pasaría el filtro ATS de una oferta (sin GTK)
+│   ├── assistant.py         # Comando y mensaje del asistente de IA y carpeta de trabajo por oferta (sin GTK)
+│   ├── cv.py                # El CV base desde el perfil, la oferta como texto y Markdown a HTML (sin GTK)
+│   ├── radar.py             # Radares: tu nivel y lo que pide la oferta por ejes, solape y propuestas (sin GTK)
+│   ├── incremental.py       # Búsquedas incrementales: ventana de fechas y retirada de ofertas antiguas
+│   ├── detail.py            # El texto de una oferta: secciones, viñetas y términos del perfil a resaltar
 │   ├── storage.py           # SQLite: perfiles, búsquedas, ofertas y resultados
 │   ├── report.py            # Exportación a HTML y CSV
 │   ├── secrets.py           # Token de Apify en el llavero
@@ -18,10 +26,19 @@ grepleo/
 │   │   ├── __init__.py      # SOURCES, plan_search() y run_search()
 │   │   ├── apify.py         # Cliente de Apify y sus errores
 │   │   ├── base.py          # Source, SearchQuery, normalización de salarios y fechas
-│   │   └── infojobs.py, indeed.py, linkedin.py
+│   │   └── infojobs.py, indeed.py, linkedin.py, tecnoempleo.py, michaelpage.py
 │   ├── i18n/                # gettext: install(), _() y ngettext(); .mo compilados (no versionados)
 │   └── ui/                  # Todo lo que importa GTK
 │       ├── gui.py           # Ventana principal, tabla, detalle, Panorama y exportación
+│       ├── detail_view.py   # El panel lateral de una oferta (TextView con estilos)
+│       ├── assistant_window.py # Terminal embebido con tu CLI de IA y guardado del CV
+│       ├── radar_view.py    # El widget de un radar (Cairo)
+│       ├── radar_panel.py   # La pestaña Radar: un radar por tema y el solape global
+│       ├── radar_legend.py  # La leyenda lateral de cada radar y el cuadro ATS
+│       ├── radar_editor.py  # El editor de los radares por temas del perfil
+│       ├── notes_panel.py   # Notas de la oferta, con guardado diferido
+│       ├── tracking_panel.py # Fase, próximos pasos, recordatorio e histórico de la oferta
+│       ├── date_picker.py   # Selector de fecha con calendario y atajos
 │       ├── profile_dialog.py, preferences.py, common.py, theming.py
 ├── tests/                   # conftest y una prueba por módulo
 ├── po/                      # grepleo.pot, en.po, README.md

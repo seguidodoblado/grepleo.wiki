@@ -8,8 +8,8 @@
 
 ## Crear un perfil
 
-- **Imprescindibles**: un requisito por línea. Los sinónimos se separan con `|`: `Power BI|powerbi|PBI`.
-- **Deseables**: un requisito por línea; suman, pero su ausencia no descarta la oferta.
+- **Habilidades técnicas**, con **Imprescindibles** (un requisito por línea; los sinónimos se separan con `|`: `Power BI|powerbi|PBI`) y **Deseables** (suman, pero su ausencia no descarta la oferta).
+- **Habilidades blandas** (liderazgo, trabajo en equipo, comunicación…), también con sus imprescindibles y deseables. Puntúan igual que las técnicas, pero en el panel de la oferta salen en su propio grupo.
 - **Prefiero que no aparezcan**: lo que restaría (por ejemplo `guardias`).
 - **Años de experiencia**, **estudios** (Sin indicar, FP, Grado, Máster) e **idiomas** con nivel A1–C2
   (`Inglés C1, Francés B1`).
@@ -26,6 +26,12 @@ se reevalúan al momento.
 - Las **ofertas por fuente** van de 5 a 500 (50 por defecto). La **fecha** y **Solo remoto** se aplican a todas las fuentes.
 - Debajo del formulario se ve el **coste estimado**. Por encima de 0,25 $ se pide confirmación.
 - Si una fuente falla (token, saldo, límite de Apify o el propio Actor), las demás siguen y se avisa.
+- **Solo novedades** (activada por defecto): si repites una búsqueda con las mismas palabras, ubicación, «Solo remoto»
+  y fuentes, Grepleo pide únicamente lo publicado desde la última vez y lo suma a lo que ya tenías, así que gasta
+  menos en Apify. Usa la ventana de fechas más corta que cubra el tiempo transcurrido (24 horas, semana o dos
+  semanas); si pasó más tiempo, hace una búsqueda completa. Si ya elegiste una fecha más corta, manda la tuya. Al
+  terminar indica cuántas ofertas son nuevas. Las ofertas de más de 60 días se retiran de la lista, salvo las
+  favoritas y las postuladas. Desmárcala para volver a pedirlo todo.
 - **Guardar** deja la búsqueda con un nombre para repetirla; la última búsqueda se recupera al abrir.
 
 ## Leer los resultados
@@ -33,12 +39,14 @@ se reevalúan al momento.
 - **✓** el criterio se cumple, **✗** no se cumple, **?** no se puede saber (la oferta no lo dice o es una ficha resumida).
 - **Encaje Alto**: puntúa alto y no falta ningún imprescindible. **Medio** y **Bajo** según el resto. **Sin datos**: no hubo nada que comprobar.
 - Una **ficha resumida** (InfoJobs) no trae la descripción completa: sus requisitos quedan en «?» y no cuentan en contra.
-- Marca cada oferta como **Favorita**, **Postulada** o **Descartada**; por defecto se ven las activas (sin descartar).
+- Marca cada oferta como **Favorita**, **Postulada** o **Descartada**; por defecto se ven las **candidatas** (todas las que no has descartado).
+- **Adaptar tu CV a una oferta**: rellena la sección **Currículum** de tu perfil (o elige un CV que ya tengas), elige la oferta y pulsa **Adaptar CV**. Se abre una ventana con un terminal donde corre tu CLI de IA (por defecto `claude`; configúrala en Preferencias con `{prompt}`, por ejemplo `codex {prompt}` u `opencode --prompt {prompt}`) con un mensaje definido: adapta tu CV base a la oferta sin inventar nada, en un formato apto para ATS, y lo escribe en `cv-adaptado.md`. Cuando exista, **Guardar CV como…** lo guarda en Markdown o como página `.html` para imprimir o guardar en PDF desde el navegador; **Abrir carpeta** abre la carpeta de esa oferta, donde se conservan las versiones anteriores. El mensaje se edita en Preferencias y puedes restablecerlo. Necesita `gir1.2-vte-3.91`.
+- **Seguimiento de cada oferta** (pestañas «Seguimiento» y «Notas» del panel): elige la **fase del proceso** (en proceso, fase final, oferta recibida, contratado, suspendido, rechazado o retirado), escribe los **próximos pasos** y apunta en el **histórico** cada contacto, entrevista, prueba o examen con su fecha y detalle (se pueden editar y borrar). Con **Recordar el** eliges un día (o «Mañana», «En 3 días», «En una semana») y al abrir la aplicación se te avisa de los recordatorios que vencen. La pestaña «Notas» es un cuadro libre. Todo se guarda solo y no se incluye en los informes. La tabla muestra la fase bajo el estado, marca con un icono las ofertas con algo apuntado (con una alarma si el recordatorio vence) y los filtros **Proceso abierto** y **Con notas o seguimiento** las reúnen.
 
 ## Panorama
 
 Cuenta los requisitos de tu catálogo en las ofertas con descripción completa y redacta conclusiones: lo más
-pedido, lo que nadie pide, reparto de encaje, remoto y salario. Las fichas resumidas no entran en estas cuentas.
+pedido, los deseables de tu perfil que ninguna oferta cita, reparto de encaje, remoto y salario. Las fichas resumidas no entran en estas cuentas.
 
 ## Exportar
 

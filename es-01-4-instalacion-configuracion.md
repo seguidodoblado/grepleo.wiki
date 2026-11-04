@@ -23,7 +23,7 @@ cd grepleo
 sudo apt install ./grepleo_<versión>_all.deb
 ```
 
-`apt` instala las dependencias: `python3-gi`, `gir1.2-gtk-4.0` y `python3-keyring`. El paquete instala el código en
+`apt` instala las dependencias: `python3-gi`, `python3-gi-cairo`, `gir1.2-gtk-4.0` y `python3-keyring` (y, recomendado, `gir1.2-vte-3.91` para el terminal del asistente de IA). El paquete instala el código en
 `/usr/share/grepleo`, con su `copyright`, el `changelog` y las páginas de manual en inglés y español (`man grepleo`).
 
 ## 3. Entorno de desarrollo
@@ -31,7 +31,7 @@ sudo apt install ./grepleo_<versión>_all.deb
 PyGObject no se instala bien con `pip` en un entorno aislado; hay que heredar los paquetes del sistema:
 
 ```bash
-sudo apt install python3-gi gir1.2-gtk-4.0 python3-keyring gettext
+sudo apt install python3-gi python3-gi-cairo gir1.2-vte-3.91 gir1.2-gtk-4.0 python3-keyring gettext
 python3 -m venv --system-site-packages .venv
 source .venv/bin/activate
 pip install -e ".[dev]"

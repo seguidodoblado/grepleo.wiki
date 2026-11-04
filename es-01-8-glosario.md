@@ -2,7 +2,7 @@
 
 | Término | Significado |
 |---|---|
-| **Actor** | Programa en la nube de Apify que extrae datos de un sitio. Grepleo usa Actors de la comunidad para InfoJobs, Indeed y LinkedIn. |
+| **Actor** | Programa en la nube de Apify que extrae datos de un sitio. Grepleo usa Actors de la comunidad para InfoJobs, Indeed, LinkedIn y Tecnoempleo; Michael Page se lee directamente de su web. |
 | **Apify** | Plataforma donde se ejecutan los Actors; se paga por uso y el plan gratuito da 5 $ al mes. |
 | **Token** | Clave personal de Apify. Grepleo la guarda en el llavero del sistema. |
 | **Perfil** | Tus criterios: requisitos, experiencia, estudios, idiomas, salario, modalidad y ubicación. |

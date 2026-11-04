@@ -13,6 +13,8 @@
 | The fit doesn't reflect an offer that does match | The evaluation works on words. Add synonyms with `|` to the requirement (`CRM|Salesforce`). |
 | The overview is empty | There are no offers with a full description in the sample; include Indeed or LinkedIn. |
 | It opens in English or Spanish unexpectedly | **Preferences → Language**, then restart (done automatically on accept). |
+| It does not open, or the window closes and the application keeps running | A stuck process may remain and keep the single instance: launching the application again only notifies that process and no window appears. Close it with `pkill -f '^grepleo -m grepleo'` and open it again. Before that, if you can, ask it to dump what it is doing with `pkill -USR1 -f '^grepleo -m grepleo'`: it is written to the log. |
+| A failure you cannot see | Errors are saved in `~/.local/share/grepleo/grepleo.log` (launched from the menu, its error output would go to `/dev/null`). When reporting a failure, attach the last lines. From a terminal (`grepleo`) errors appear in it. |
 | Odd theme or icons | **Preferences → Theme** (System, Light, Dark). |
 
 To report a bug, open an [issue](https://github.com/seguidodoblado/grepleo/issues) with the version (**About

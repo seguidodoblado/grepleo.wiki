@@ -11,6 +11,14 @@ grepleo/
 │   ├── profiles.py          # Profile, terms with synonyms and offer types
 │   ├── matching.py          # evaluate(): ✓/✗/? criteria and fit
 │   ├── panorama.py          # Most requested requirements and conclusions
+│   ├── logsetup.py          # Error log and thread dump with SIGUSR1 (no GTK)
+│   ├── links.py             # Professional profiles: platforms, address cleaning and CV links (no GTK)
+│   ├── ats.py               # Estimate of whether the CV would pass an offer's ATS filter (no GTK)
+│   ├── assistant.py         # AI assistant command and message and per-offer working folder (no GTK)
+│   ├── cv.py                # The base CV from the profile, the offer as text and Markdown to HTML (no GTK)
+│   ├── radar.py             # Radars: your level and what the offer asks per axis, overlap and proposals (no GTK)
+│   ├── incremental.py       # Incremental searches: date window and dropping old offers
+│   ├── detail.py            # An offer's text: sections, bullets and the profile terms to highlight
 │   ├── storage.py           # SQLite: profiles, searches, offers and results
 │   ├── report.py            # HTML and CSV export
 │   ├── secrets.py           # Apify token in the keyring
@@ -18,10 +26,19 @@ grepleo/
 │   │   ├── __init__.py      # SOURCES, plan_search() and run_search()
 │   │   ├── apify.py         # Apify client and its errors
 │   │   ├── base.py          # Source, SearchQuery, salary and date normalisation
-│   │   └── infojobs.py, indeed.py, linkedin.py
+│   │   └── infojobs.py, indeed.py, linkedin.py, tecnoempleo.py, michaelpage.py
 │   ├── i18n/                # gettext: install(), _() and ngettext(); compiled .mo (not versioned)
 │   └── ui/                  # Everything that imports GTK
 │       ├── gui.py           # Main window, table, detail, Overview and export
+│       ├── detail_view.py   # The offer's side panel (a styled TextView)
+│       ├── assistant_window.py # Embedded terminal with your AI CLI and CV saving
+│       ├── radar_view.py    # A radar widget (Cairo)
+│       ├── radar_panel.py   # The Radar tab: one radar per topic and the overall overlap
+│       ├── radar_legend.py  # Each radar's side legend and the ATS box
+│       ├── radar_editor.py  # The editor of the profile's radars by topic
+│       ├── notes_panel.py   # The offer's notes, with deferred saving
+│       ├── tracking_panel.py # The offer's stage, next steps, reminder and history
+│       ├── date_picker.py   # Date picker with a calendar and shortcuts
 │       ├── profile_dialog.py, preferences.py, common.py, theming.py
 ├── tests/                   # conftest and one test file per module
 ├── po/                      # grepleo.pot, en.po, README.md

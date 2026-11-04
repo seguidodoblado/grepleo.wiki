@@ -9,36 +9,46 @@ From top to bottom:
 2. **Profile** (dropdown with **New**, **Edit** and **Delete**) and **saved searches** (dropdown with **Save** and
    delete). The "(New search)" entry clears the form, and the last search is restored on startup.
 3. **Search form**: *Position or keywords*, location, publication date (any, last 24 hours, last week, last month),
-   **Remote only**, offers per source, the InfoJobs, Indeed and LinkedIn checkboxes and the **Search** button.
+   **Remote only**, offers per source, the source checkboxes (each with its icon) and the **Search** button.
    The **estimated cost** on Apify is shown below.
 4. **"Offers" and "Overview" tabs.**
 
 ## Offers
 
-- **Table** with company and position, offer type, **fit** (High/Medium/Low/No data), criteria met (for example
-  `4/6`), source and date. It sorts by any column.
-- **Filters**: free text (company, position or requirement), fit, type and state (active, all, favourites, applied,
-  discarded). The counter shows "X of Y offers".
-- **Detail** of the selected offer: the list of criteria with ✓ / ✗ / ? and the reason for each, the profile it was
-  evaluated with, the **summary card** or **possibly closed** notice and the **estimated salary** when the portal
-  estimates it. Buttons to mark **Favourite**, **Applied**, **Discard**, **Remove mark** and **Open offer** in the browser.
+- **Table** on the left, with company and position, location and work mode, salary, **fit** (High/Medium/Low/No
+  data, with the criteria met, for example `4/6`), state and the source's icon (its name shows on hover). The
+  whole row takes the fit's colour (green, orange or red) and it sorts by any column; by default, from best to
+  worst fit.
+- **Filters**: free text (company, position or requirement), fit, **work mode** (all, remote, hybrid, on-site or not stated), type and state (candidates, all, favourites, applied,
+  discarded, with notes or reminder). The counter shows "X of Y offers".
+- **Side panel** on the right, with the selected offer. At the top, always in view, the buttons (**Favourite**,
+  **Applied**, **Discard** or **Remove mark**, **Tailor CV** (opens the terminal with your AI) and **Open offer** in the browser). Below, a text you can select
+  and copy, with:
+  - the title, company, location and work mode, and a line with the salary, experience, contract, studies and date;
+  - the **fit** in its colour, the offer type and the **summary card** or **possibly closed** notices (an
+    **estimated salary** is marked in the data line);
+  - the **criteria** in three groups (**hard skills**, **soft skills** and **conditions**: experience, education, salary, work mode and location), one per line, with ✓ / ✗ / ? in colour and the reason (what is met in green and what is not in red, text included); whatever is not met is shown in red, and a missing **must-have** requirement has its whole line highlighted in red;
+  - the **full description**, uncut, split into sections (Requirements, Nice to have, We offer…) and bullets, with
+    **what you ask for in your profile highlighted in green** and **what you'd rather avoid in red**.
 
+  Below the buttons, the panel has **four tabs** (the last one you used is remembered; a dot on “Follow-up” and “Notes” warns that the offer has something written):
+  - **Offer**: the text described above.
+  - **Radar**: the **skills radars**, one below another with scrolling. At the top, the **overall overlap** (how much of what the offer asks you cover with your levels: more overlap, better chances of fit) and, for each radar, a polygon with your profile filled in (the colour intensifies towards the edges) and, overlaid with a dashed outline in the fit colour, what the offer asks for, with its own overlap percentage. The first is the **general** one (technical, soft, experience, languages and studies); the following are your profile's **radars by topic**. An axis the offer does not let us know carries a “?”. Hover to see the values. Each radar has a **side legend** (below if the panel is narrow) that explains it in words: what each polygon is, how many points you cover of those the offer asks for and, axis by axis, what you have, what it asks and why, whether you cover it (green ✓) or by how much you fall short (red ✗), and what you lack most. At the very top, the offer's **estimated ATS compatibility**: the percentage with its bar, the verdict (likely, possible or unlikely), the reliability, where it comes from (keywords, position, CV structure and knock-out requirements), the keywords your CV does not cite and which CV was read. The **Offer** tab also shows “ATS ≈ X %” next to the fit.
+  - **Follow-up**: the **process stage** (no process, in progress, final stage, offer received, hired, process suspended, rejected by the company or withdrawn by you), the **reminder** (“Remind me on”, with a calendar and shortcuts), the **next steps** box and the **history**: each entry has a date, a type (contact, interview, test or exam, offer, other) and details, and can be edited or deleted. Everything saves itself.
+  - **Notes**: a free-text box for the offer, which also saves itself.
+  The **Notes** column of the table shows an icon if the offer has anything written (notes, stage, next steps,
+  history or reminder), and an alarm if the reminder is due today or earlier. The **Status** column shows the process stage below it.
+  The border between the table and the panel can be dragged.
 ## Overview
-
 Bars with the most requested requirements **over offers with a full description only**, and below them conclusions
-written by counting: the most requested, what nobody asks for, the fit distribution, how many offers are remote and
+written by counting: the most requested, the nice-to-haves of your profile that no offer mentions, the fit distribution, how many offers are remote and
 how many publish a salary.
-
 ## Profile editor
-
 Name, who you are, years of experience, studies (Not specified, Vocational, Degree, Master), languages with level
-A1–C2, minimum gross annual salary, must-haves, nice-to-haves, what you'd rather not find, accepted work modes,
-locations, offer types and notes. Details in the [Usage guide](en-01-5-usage-guide).
-
+A1–C2, minimum gross annual salary, **hard skills** and **soft skills** (each with its must-haves and nice-to-haves, in two columns), what you'd rather not find, accepted work modes,
+locations, offer types and notes, and a **Curriculum vitae** section (full name, email, phone, **professional profiles** (LinkedIn, GitHub, GitLab, Stack Overflow, website, Behance, Medium and Bluesky, each with its icon and its box: just the username or paste the address, which cleans itself up and warns if it is from another platform) and other links —one per line—, which the base CV joins on a single line with their name and separated by “ · ”, work experience, education and, optionally, a CV you already have). In **General radar** you set with sliders (0 to 10) how you rate yourself on each axis, with a preview; whatever you do not touch keeps coming from the profile data and **Recalculate from the profile** resets it. In **Radars by topic** you add your own radars: each with a name, 3 to 8 elements (one per line, with synonyms and your level: `AWS|amazon web services = 8`) and its preview; **Propose radars from my skills** groups them by topic from your requirements. The window can be **maximized** (button in the top bar) or resized: the text boxes grow with it and the Cancel and Save buttons always stay in view. Details in the [Usage guide](en-01-5-usage-guide).
 ## Preferences
-
 Language (System, Español, English), theme (System, Light, Dark), Apify token (with **Check connection** and
 **Forget token**) and maximum spend per search. Language and theme apply **after restarting** the application, and
 Grepleo restarts itself when you accept.
-
 See also: [Technical specifications](en-01-3-technical-specifications).

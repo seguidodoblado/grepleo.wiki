@@ -9,31 +9,49 @@ De arriba abajo:
 2. **Perfil** (desplegable con **Nuevo**, **Editar** y **Borrar**) y **búsquedas guardadas** (desplegable con
    **Guardar** y borrar). La entrada «(Búsqueda nueva)» limpia el formulario y la última búsqueda se recupera al abrir.
 3. **Formulario de búsqueda**: *Puesto o palabras clave*, ubicación, fecha de publicación (cualquiera, últimas 24
-   horas, última semana, último mes), **Solo remoto**, ofertas por fuente, las casillas de InfoJobs, Indeed y
-   LinkedIn y el botón **Buscar**. Debajo se muestra el **coste estimado** en Apify.
+   horas, última semana, último mes), **Solo remoto**, ofertas por fuente, las casillas de las fuentes (cada una con su icono) y el botón **Buscar**. Debajo se muestra el **coste estimado** en Apify.
 4. **Pestañas «Ofertas» y «Panorama»**.
 
 ## Ofertas
 
-- **Tabla** con empresa y puesto, tipo de oferta, **encaje** (Alto/Medio/Bajo/Sin datos), criterios cumplidos
-  (por ejemplo `4/6`), fuente y fecha. Se ordena por cualquier columna.
-- **Filtros**: texto libre (empresa, puesto o requisito), encaje, tipo y estado (activas, todas, favoritas,
-  postuladas, descartadas). El contador muestra «X de Y ofertas».
-- **Detalle** de la oferta elegida: lista de criterios con ✓ / ✗ / ? y el motivo de cada uno, el perfil con el que
-  se evaluó, el aviso de **ficha resumida** o **posiblemente cerrada** y **salario estimado** cuando el portal lo
-  estima. Botones para marcar **Favorita**, **Postulada**, **Descartar**, **Quitar marca** y **Abrir oferta** en el navegador.
+- **Tabla** a la izquierda, con empresa y puesto, ubicación y modalidad, salario, **encaje** (Alto/Medio/Bajo/Sin
+  datos, con los criterios cumplidos, por ejemplo `4/6`), estado y el icono de la fuente (su nombre sale al pasar el
+  ratón). Toda la fila lleva el color del encaje (verde, naranja o rojo) y se ordena por cualquier columna; por
+  defecto, de mejor a peor encaje.
+- **Filtros**: texto libre (empresa, puesto o requisito), encaje, **modalidad** (todas, remoto, híbrido, presencial o sin indicar), tipo y estado (candidatas, todas, favoritas,
+  postuladas, descartadas, con notas o recordatorio). El contador muestra «X de Y ofertas».
+- **Panel lateral** a la derecha, con la oferta elegida. Arriba, siempre a la vista, los botones (**Favorita**,
+  **Postulada**, **Descartar** o **Quitar marca**, **Adaptar CV** (abre el terminal con tu IA) y **Abrir oferta** en el navegador). Debajo, un texto que se
+  puede seleccionar y copiar, con:
+  - el título, la empresa, la ubicación y la modalidad, y una línea con el salario, la experiencia, el contrato, los
+    estudios y la fecha;
+  - el **encaje** con su color, el tipo de oferta y los avisos de **ficha resumida** o **posiblemente cerrada**
+    (el **salario estimado** se marca en la línea de datos);
+  - los **criterios** en tres grupos (**habilidades técnicas**, **habilidades blandas** y **condiciones**: experiencia, estudios, salario, modalidad y ubicación), uno por línea, con ✓ / ✗ / ? en su color y el motivo (lo que se cumple, en verde, y lo que no, en rojo, también el texto); lo que no se cumple sale en rojo, y un requisito **imprescindible** que falta, con toda la línea resaltada en rojo;
+  - la **descripción completa**, sin recortar, dividida en secciones (Requisitos, Se valorará, Ofrecemos…) y
+    viñetas, con **lo que pides en tu perfil resaltado en verde** y **lo que prefieres evitar en rojo**.
+
+  Debajo de los botones, el panel tiene **cuatro pestañas** (se recuerda la última que usaste; un punto en «Seguimiento» y «Notas» avisa de que esa oferta tiene algo apuntado):
+  - **Oferta**: el texto descrito arriba.
+  - **Radar**: los **radares de competencias**, uno bajo otro con scroll. Arriba, el **solape global** (cuánto de lo que pide la oferta cubres con tus niveles: más solape, más posibilidades de encaje) y, para cada radar, un polígono con tu perfil relleno (el color se intensifica hacia los extremos) y, superpuesto con trazo discontinuo y el color del encaje, lo que pide la oferta, con su propio porcentaje de solape. El primero es el **general** (técnicas, blandas, experiencia, idiomas y estudios); los siguientes son los **radares por temas** de tu perfil. Un eje que la oferta no permite saber lleva «?». Al pasar el ratón salen los valores. Cada radar lleva una **leyenda lateral** (debajo si el panel es estrecho) que lo explica con palabras: qué es cada polígono, cuántos puntos cubres de los que pide la oferta y, eje por eje, lo que tienes, lo que pide y por qué, si lo cubres (✓ verde) o cuánto te falta (✗ rojo), y lo que más te falta. Arriba del todo, la **compatibilidad ATS estimada** de la oferta: el porcentaje con su barra, el veredicto (probable, posible o poco probable), la fiabilidad, de dónde sale (palabras clave, cargo, estructura del CV y requisitos eliminatorios), las palabras clave que tu CV no cita y qué CV se ha leído. En la pestaña **Oferta** también sale «ATS ≈ X %» junto al encaje.
+  - **Seguimiento**: la **fase del proceso** (sin proceso, en proceso, fase final, oferta recibida, contratado, proceso suspendido, rechazado por la empresa o retirado por ti), el **recordatorio** («Recordar el», con calendario y atajos), el cuadro de **próximos pasos** y el **histórico**: cada anotación lleva fecha, tipo (contacto, entrevista, prueba o examen, oferta, otro) y detalle, y se puede editar o borrar. Todo se guarda solo.
+  - **Notas**: un cuadro de texto libre para la oferta, que también se guarda solo.
+  La columna **Notas** de la tabla muestra un icono si la oferta tiene algo apuntado (notas, fase, próximos pasos,
+  histórico o recordatorio), y una alarma si el recordatorio vence hoy o antes. La columna **Estado** muestra debajo la fase del proceso.
+
+  El borde entre la tabla y el panel se arrastra.
 
 ## Panorama
 
 Barras con los requisitos más pedidos **solo sobre las ofertas con descripción completa**, y debajo conclusiones
-redactadas contando: lo más pedido, lo que nadie pide, el reparto de encaje, cuántas ofertas son en remoto y
+redactadas contando: lo más pedido, los deseables de tu perfil que ninguna oferta cita, el reparto de encaje, cuántas ofertas son en remoto y
 cuántas publican salario.
 
 ## Editor de perfil
 
 Nombre, quién eres, años de experiencia, estudios (Sin indicar, FP, Grado, Máster), idiomas con nivel A1–C2,
-salario mínimo bruto anual, imprescindibles, deseables, lo que prefieres que no aparezca, modalidades aceptadas,
-ubicaciones, tipos de oferta y notas. Los detalles están en [Guía de uso](es-01-5-guia-uso).
+salario mínimo bruto anual, **habilidades técnicas** y **habilidades blandas** (cada una con sus imprescindibles y deseables, en dos columnas), lo que prefieres que no aparezca, modalidades aceptadas,
+ubicaciones, tipos de oferta y notas, y una sección **Currículum** (nombre completo, correo, teléfono, **perfiles profesionales** (LinkedIn, GitHub, GitLab, Stack Overflow, web, Behance, Medium y Bluesky, cada uno con su icono y su casilla: basta el nombre de usuario o pegar la dirección, que se limpia sola y avisa si es de otra plataforma) y otros enlaces —uno por línea—, que el CV base junta en una sola línea con su nombre y separados por « · », experiencia profesional, formación y, opcionalmente, un CV que ya tengas). En **Radar general** fijas con deslizadores (0 a 10) cómo te valoras en cada eje, con una vista previa; lo que no toques sigue saliendo de los datos del perfil y **Recalcular desde el perfil** lo restablece. En **Radares por temas** añades radares propios: cada uno con un nombre, de 3 a 8 elementos (uno por línea, con sinónimos y tu nivel: `AWS|amazon web services = 8`) y su vista previa; **Proponer radares desde mis habilidades** los agrupa por temas a partir de tus requisitos. La ventana se puede **maximizar** (botón de la barra superior) o redimensionar: las cajas de texto crecen con ella y los botones Cancelar y Guardar siempre quedan a la vista. Los detalles están en [Guía de uso](es-01-5-guia-uso).
 
 ## Preferencias
 

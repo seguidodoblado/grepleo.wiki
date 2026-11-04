@@ -1,7 +1,7 @@
 # Product description
 
 **Grepleo** is a desktop application for Debian and derivatives (GTK 4 + PyGObject) that searches job offers on
-**InfoJobs, Indeed and LinkedIn** and checks, offer by offer, **which criteria of your profile you meet**.
+**InfoJobs, Indeed, LinkedIn, Tecnoempleo and Michael Page** and checks, offer by offer, **which criteria of your profile you meet**.
 
 ## The problem it solves
 
@@ -11,7 +11,7 @@ meet (✓), what you don't (✗) and what cannot be known (?).
 
 ## What it does
 
-- **One search, three sources**: position or keywords, location, publication date and remote only. Offers are
+- **One search, four sources**: position or keywords, location, publication date and remote only. Offers are
   fetched with community *Actors* from [Apify](https://apify.com/), and offers repeated across portals are merged.
 - **Local rule-based evaluation** against your profile: must-have and nice-to-have requirements (with synonyms),
   experience, studies, languages with level, minimum salary, work mode, location and what you'd rather not find.
