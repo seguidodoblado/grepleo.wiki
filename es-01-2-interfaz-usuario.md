@@ -18,8 +18,9 @@ De arriba abajo:
   datos, con los criterios cumplidos, por ejemplo `4/6`), estado y el icono de la fuente (su nombre sale al pasar el
   ratón). Toda la fila lleva el color del encaje (verde, naranja o rojo) y se ordena por cualquier columna; por
   defecto, de mejor a peor encaje.
-- **Filtros**: texto libre (empresa, puesto o requisito), encaje, **modalidad** (todas, remoto, híbrido, presencial o sin indicar), tipo y estado (candidatas, todas, favoritas,
+- **Filtros**: texto libre (empresa, puesto o requisito), encaje, **ATS** (probable, posible o poco probable), **modalidad** (todas, remoto, híbrido, presencial o sin indicar), tipo y estado (candidatas, todas, favoritas,
   postuladas, descartadas, con notas o recordatorio). El contador muestra «X de Y ofertas».
+- **Columna ATS**: la compatibilidad ATS estimada de cada oferta, que se rellena en segundo plano nada más cargar la lista (muestra «…» hasta entonces). Se puede **ordenar** por ella para ver arriba las ofertas donde tu CV más probablemente pasa el filtro, y al pasar el ratón sale el veredicto y la fiabilidad. El editor del perfil avisa si en **Idiomas** escribes un nivel suelto («A2»), que se guardaría como un idioma llamado «A2»: hay que escribir «Inglés A2».
 - **Panel lateral** a la derecha, con la oferta elegida. Arriba, siempre a la vista, los botones (**Favorita**,
   **Postulada**, **Descartar** o **Quitar marca**, **Adaptar CV** (abre el terminal con tu IA) y **Abrir oferta** en el navegador). Debajo, un texto que se
   puede seleccionar y copiar, con:

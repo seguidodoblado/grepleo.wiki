@@ -19,8 +19,9 @@ From top to bottom:
   data, with the criteria met, for example `4/6`), state and the source's icon (its name shows on hover). The
   whole row takes the fit's colour (green, orange or red) and it sorts by any column; by default, from best to
   worst fit.
-- **Filters**: free text (company, position or requirement), fit, **work mode** (all, remote, hybrid, on-site or not stated), type and state (candidates, all, favourites, applied,
+- **Filters**: free text (company, position or requirement), fit, **ATS** (likely, possible or unlikely), **work mode** (all, remote, hybrid, on-site or not stated), type and state (candidates, all, favourites, applied,
   discarded, with notes or reminder). The counter shows "X of Y offers".
+- **ATS column**: each offer's estimated ATS compatibility, filled in the background right after the list loads (it shows “…” until then). You can **sort** by it to see at the top the offers where your CV is most likely to pass the filter, and hovering shows the verdict and the reliability. The profile editor warns if in **Languages** you type a bare level (“A2”), which would be stored as a language called “A2”: write “English A2”.
 - **Side panel** on the right, with the selected offer. At the top, always in view, the buttons (**Favourite**,
   **Applied**, **Discard** or **Remove mark**, **Tailor CV** (opens the terminal with your AI) and **Open offer** in the browser). Below, a text you can select
   and copy, with:
