@@ -14,13 +14,13 @@ Apify's *run-sync-get-dataset-items* API with `maxTotalChargeUsd` as a URL param
 
 | Source | Actor | Description | Cost (free plan) |
 |---|---|---|---|
-| InfoJobs | `igolaizola/infojobs-scraper` | Summary card only | $0.001 + $0.001 per offer |
+| InfoJobs | `unfenced-group/infojobs-net-scraper` | Full description (`fetchDetails`), itemised salary and work mode | $0.00005 + $0.00079 per offer |
 | Indeed | `valig/indeed-jobs-scraper` | Full description | $0.001 + $0.0001 per offer |
 | LinkedIn | `valig/linkedin-jobs-scraper` | Full description | $0.001 + $0.0004 per offer |
 | Tecnoempleo | `blackfalcondata/tecnoempleo-scraper` | Full description, itemised salary and technologies | $0.01 + $0.0015 per offer |
 | Michael Page | *(no Actor: direct read of `michaelpage.es`)* | Full description and sector; salary only as a minimum band | Free |
 
-The first four are **community Actors**: they may change or disappear. Prices are those of Apify's free plan at the
+InfoJobs has no “remote only” filter in its Actor: it is applied locally to what it returns (`Source.refine`). The first four are **community Actors**: they may change or disappear. Prices are those of Apify's free plan at the
 time of writing. Each source fails independently, and Apify errors (401, 402, 403, 404, 408, 429…) are shown with a
 clear message.
 

@@ -9,7 +9,7 @@
 | "Apify limits requests" (429) | Too many searches in a row. Wait a little. |
 | "The search took too long" (408) | Apify cut the run. Reduce offers per source or repeat the search. |
 | A source returns nothing | The Actors are community ones and may change or stop working. Try the other sources and check the Actor on Apify. |
-| Almost everything is "?" on InfoJobs | Expected: InfoJobs only gives a summary card, without the full description. |
+| Almost everything is "?" on an offer | It is a summary card: its source did not bring the full description. It should no longer happen with InfoJobs; InfoJobs offers stored with the previous Actor stay summarized until you repeat the search without “Solo novedades”. |
 | The fit doesn't reflect an offer that does match | The evaluation works on words. Add synonyms with `|` to the requirement (`CRM|Salesforce`). |
 | The overview is empty | There are no offers with a full description in the sample; include Indeed or LinkedIn. |
 | It opens in English or Spanish unexpectedly | **Preferences → Language**, then restart (done automatically on accept). |

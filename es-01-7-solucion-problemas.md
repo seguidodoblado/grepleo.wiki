@@ -9,7 +9,7 @@
 | «Apify limita las peticiones» (429) | Demasiadas búsquedas seguidas. Espera un poco. |
 | «La búsqueda tardó demasiado» (408) | Apify cortó la ejecución. Reduce las ofertas por fuente o repite la búsqueda. |
 | Una fuente no devuelve nada | Los Actors son de la comunidad y pueden cambiar o dejar de funcionar. Prueba las otras fuentes y mira el Actor en Apify. |
-| Casi todo sale «?» en InfoJobs | Es normal: InfoJobs solo da ficha resumida, sin descripción completa. |
+| Casi todo sale «?» en una oferta | Es una ficha resumida: su fuente no trajo la descripción completa. Con InfoJobs ya no debería pasar; las ofertas de InfoJobs guardadas con el Actor anterior siguen siendo resumidas hasta que repitas la búsqueda sin «Solo novedades». |
 | El encaje no refleja una oferta que sí encaja | La evaluación es por palabras. Añade sinónimos con `|` al requisito (`CRM|Salesforce`). |
 | El panorama sale vacío | No hay ofertas con descripción completa en la muestra; incluye Indeed o LinkedIn. |
 | Abre en inglés o en español sin querer | **Preferencias → Idioma**, y reinicia (se hace solo al aceptar). |
