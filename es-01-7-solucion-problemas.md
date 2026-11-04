@@ -14,6 +14,7 @@
 | El panorama sale vacío | No hay ofertas con descripción completa en la muestra; incluye Indeed o LinkedIn. |
 | Abre en inglés o en español sin querer | **Preferencias → Idioma**, y reinicia (se hace solo al aceptar). |
 | No se abre, o la ventana se cierra y la aplicación sigue en marcha | Puede quedar un proceso colgado que mantiene la instancia única: al lanzar la aplicación de nuevo solo se avisa a ese proceso y no aparece ninguna ventana. Ciérralo con `pkill -f '^grepleo -m grepleo'` y vuelve a abrirla. Antes, si puedes, pídele que vuelque lo que hace con `pkill -USR1 -f '^grepleo -m grepleo'`: queda en el registro. |
+| La aplicación se cierra de golpe | Mira el final de `~/.local/share/grepleo/grepleo.log`: un *Fatal Python error: Segmentation fault* con su traza dice dónde se cayó. Al informar, adjunta esas líneas. |
 | Un fallo que no se ve | Los errores se guardan en `~/.local/share/grepleo/grepleo.log` (lanzada desde el menú, su salida de errores iría a `/dev/null`). Al informar de un fallo, adjunta las últimas líneas. Desde un terminal (`grepleo`) los errores salen en él. |
 | Tema o iconos raros | **Preferencias → Tema** (Sistema, Claro, Oscuro). |
 
