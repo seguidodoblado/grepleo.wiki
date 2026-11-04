@@ -11,6 +11,7 @@ grepleo/
 │   ├── profiles.py          # Perfil, términos con sinónimos y tipos de oferta
 │   ├── matching.py          # evaluate(): criterios ✓/✗/? y encaje
 │   ├── panorama.py          # Requisitos más pedidos y conclusiones
+│   ├── gaps.py              # Qué te falta más veces: huecos del perfil frente a las ofertas (sin GTK)
 │   ├── logsetup.py          # Registro de errores y volcado de hilos con SIGUSR1 (sin GTK)
 │   ├── links.py             # Perfiles profesionales: plataformas, limpieza de direcciones y enlaces del CV (sin GTK)
 │   ├── ats.py               # Estimación de si el CV pasaría el filtro ATS de una oferta (sin GTK)

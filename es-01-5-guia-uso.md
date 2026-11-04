@@ -48,6 +48,8 @@ se reevalúan al momento.
 Cuenta los requisitos de tu catálogo en las ofertas con descripción completa y redacta conclusiones: lo más
 pedido, los deseables de tu perfil que ninguna oferta cita, reparto de encaje, remoto y salario. Las fichas resumidas no entran en estas cuentas.
 
+**Qué te falta más veces** lista lo que piden tus ofertas y no cubres: lo que no está en tu perfil ni en tus radares y los elementos de tus radares con nivel menor de 7. Va primero lo que más repiten las ofertas de encaje alto o medio, con cuántas lo piden como requisito. Se calcula en segundo plano y solo cuenta ofertas con descripción completa.
+
 ## Exportar
 
 **Exportar → Informe HTML…** genera un fichero único que se abre en cualquier navegador y se puede enviar; **Tabla

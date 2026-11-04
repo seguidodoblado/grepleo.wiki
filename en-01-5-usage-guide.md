@@ -48,6 +48,8 @@ offers are re-evaluated instantly.
 It counts the requirements of your catalogue over offers with a full description and writes conclusions: the most
 requested, the nice-to-haves of your profile that no offer mentions, fit distribution, remote and salary. Summary cards are left out of these counts.
 
+**What you lack most often** lists what your offers ask for and you do not cover: what is neither in your profile nor in your radars, and the radar items with a level below 7. What the high and medium fit offers repeat most comes first, with how many ask for it as a requirement. It is computed in the background and only counts offers with a full description.
+
 ## Exporting
 
 **Export → HTML report…** produces a single file that opens in any browser and can be sent on; **CSV table…** a

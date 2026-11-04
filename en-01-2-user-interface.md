@@ -16,7 +16,7 @@ From top to bottom:
 ## Offers
 
 - **Table** on the left, with company and position, location and work mode, salary, **fit** (High/Medium/Low/No
-  data, with the criteria met, for example `4/6`), state and the source's icon (its name shows on hover). The
+  data, with the weighted score that sorts the table, for example “62 %”; hovering shows the count of criteria, for example `4/6`), state and the source's icon (its name shows on hover). The
   whole row takes the fit's colour (green, orange or red) and it sorts by any column; by default, from best to
   worst fit.
 - **Filters**: free text (company, position or requirement), fit, **ATS** (likely, possible or unlikely), **work mode** (all, remote, hybrid, on-site or not stated), type and state (candidates, all, favourites, applied,
@@ -43,7 +43,7 @@ From top to bottom:
 ## Overview
 Bars with the most requested requirements **over offers with a full description only**, and below them conclusions
 written by counting: the most requested, the nice-to-haves of your profile that no offer mentions, the fit distribution, how many offers are remote and
-how many publish a salary.
+how many publish a salary. Between the bars and the conclusions, **What you lack most often** (computed in the background) shows what your offers ask for and you do not cover, with how many ask for it.
 ## Profile editor
 Name, who you are, years of experience, studies (Not specified, Vocational, Degree, Master), languages with level
 A1–C2, minimum gross annual salary, **hard skills** and **soft skills** (each with its must-haves and nice-to-haves, in two columns), what you'd rather not find, accepted work modes,
