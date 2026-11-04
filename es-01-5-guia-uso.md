@@ -48,7 +48,9 @@ se reevalúan al momento.
 Cuenta los requisitos de tu catálogo en las ofertas con descripción completa y redacta conclusiones: lo más
 pedido, los deseables de tu perfil que ninguna oferta cita, reparto de encaje, remoto y salario. Las fichas resumidas no entran en estas cuentas.
 
-**Qué te falta más veces** lista lo que piden tus ofertas y no cubres: lo que no está en tu perfil ni en tus radares y los elementos de tus radares con nivel menor de 7. Va primero lo que más repiten las ofertas de encaje alto o medio, con cuántas lo piden como requisito. Se calcula en segundo plano y solo cuenta ofertas con descripción completa.
+**Qué te falta más veces** lista lo que piden tus ofertas y no cubres: lo que no está en tu perfil ni en tus radares y los elementos de tus radares con nivel menor de 7. Va primero lo que más repiten las ofertas de encaje alto o medio, con cuántas lo piden como requisito. Se calcula en segundo plano y solo cuenta ofertas con descripción completa. Es un cuadro rojo con una barra por elemento: formarte en lo primero es lo que más subiría tu encaje.
+
+**Tus puntos fuertes** es el cuadro verde contrario: lo que ya tienes (ejes de radar con nivel de 7 o más y tus habilidades técnicas) ordenado por cuántas ofertas lo piden, para que lo destaques en el CV y en las entrevistas. «CI» y «CD» por separado se cuentan como «CI/CD».
 
 ## Exportar
 

@@ -46,7 +46,7 @@ De arriba abajo:
 
 Barras con los requisitos más pedidos **solo sobre las ofertas con descripción completa**, y debajo conclusiones
 redactadas contando: lo más pedido, los deseables de tu perfil que ninguna oferta cita, el reparto de encaje, cuántas ofertas son en remoto y
-cuántas publican salario. Entre las barras y las conclusiones, **Qué te falta más veces** (calculado en segundo plano) muestra lo que piden tus ofertas y no cubres, con cuántas lo piden.
+cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calculados en segundo plano: uno rojo degradado, **Qué te falta más veces** (lo que piden tus ofertas y no cubres), y uno verde, **Tus puntos fuertes** (lo que ya tienes y más piden), con una barra y el número de ofertas por elemento.
 
 ## Editor de perfil
 

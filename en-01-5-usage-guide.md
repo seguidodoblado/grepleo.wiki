@@ -48,7 +48,9 @@ offers are re-evaluated instantly.
 It counts the requirements of your catalogue over offers with a full description and writes conclusions: the most
 requested, the nice-to-haves of your profile that no offer mentions, fit distribution, remote and salary. Summary cards are left out of these counts.
 
-**What you lack most often** lists what your offers ask for and you do not cover: what is neither in your profile nor in your radars, and the radar items with a level below 7. What the high and medium fit offers repeat most comes first, with how many ask for it as a requirement. It is computed in the background and only counts offers with a full description.
+**What you lack most often** lists what your offers ask for and you do not cover: what is neither in your profile nor in your radars, and the radar items with a level below 7. What the high and medium fit offers repeat most comes first, with how many ask for it as a requirement. It is computed in the background and only counts offers with a full description. It is a red card with one bar per item: training in the first ones is what would raise your fit the most.
+
+**Your strengths** is the opposite green card: what you already have (radar items at level 7 or more and your hard skills) ordered by how many offers ask for it, so you highlight it in your CV and in interviews. “CI” and “CD” listed separately count as “CI/CD”.
 
 ## Exporting
 
