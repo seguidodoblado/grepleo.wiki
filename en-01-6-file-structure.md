@@ -34,6 +34,7 @@ grepleo/
 │       ├── detail_view.py   # The offer's side panel (a styled TextView)
 │       ├── assistant_window.py # Embedded terminal with your AI CLI and CV saving
 │       ├── radar_view.py    # A radar widget (Cairo)
+│       ├── radar_minimap.py # The minimap: one thumbnail per radar with its overlap
 │       ├── radar_panel.py   # The Radar tab: one radar per topic and the overall overlap
 │       ├── radar_legend.py  # Each radar's side legend and the ATS box
 │       ├── radar_editor.py  # The editor of the profile's radars by topic

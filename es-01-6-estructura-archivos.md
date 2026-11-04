@@ -34,6 +34,7 @@ grepleo/
 │       ├── detail_view.py   # El panel lateral de una oferta (TextView con estilos)
 │       ├── assistant_window.py # Terminal embebido con tu CLI de IA y guardado del CV
 │       ├── radar_view.py    # El widget de un radar (Cairo)
+│       ├── radar_minimap.py # El minimapa: una miniatura por radar con su solape
 │       ├── radar_panel.py   # La pestaña Radar: un radar por tema y el solape global
 │       ├── radar_legend.py  # La leyenda lateral de cada radar y el cuadro ATS
 │       ├── radar_editor.py  # El editor de los radares por temas del perfil
