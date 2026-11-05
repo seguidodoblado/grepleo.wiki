@@ -62,6 +62,10 @@ Cada radar compara dos polígonos con la misma escala de 0 a 10: **tu nivel** y 
 
 Los radares del perfil frente a la demanda **media** de las ofertas que se ven (todas, solo las de encaje alto o medio, o solo las de encaje bajo). La demanda de un eje es la media entre las ofertas que lo piden y su peso en el solape es la parte de ofertas que lo piden (`RadarData.weights`); en técnicas y blandas, tu lado es lo que cubres de lo que cita cada oferta. Se calcula en un hilo al abrir la pestaña, con un testigo para descartar resultados viejos y una clave que evita recalcular si nada cambió. Detalle en [Ponderaciones y umbrales](es-01-10-ponderaciones-umbrales).
 
+## Plan de estudio (`study.py`, `ui/study_links.py`)
+
+`study_plan(market)` ordena los ejes de los radares por tema donde la demanda media supera tu nivel por `parte de ofertas que lo piden × (demanda − nivel)`. `certifications_for(nombre)` busca en una tabla propia (`CERTIFICATIONS`, con `LAST_REVIEW`) las certificaciones del tema o, si es un servicio de una plataforma, las de esta (`similar.parents_of`); `course_links(nombre)` construye las búsquedas de Udemy (`lang=es|en`) y Coursera (`language=Spanish|English`). La aplicación no consulta esos sitios: el botón «Estudiar» solo abre las direcciones en el navegador.
+
 ## Mapa (`geocode.py`, `ui/map_page.py`)
 
 Las ofertas visibles como marcadores de libshumate (`gir1.2-shumate-1.0`, opcional con aviso) sobre las imágenes de OpenStreetMap (sin clave); en el tema oscuro el mapa se invierte con un filtro CSS y cada marcador se invierte otra vez para conservar su color. Cada marcador es un lugar, con el color del mejor encaje de sus ofertas. `clean_place()` descarta lo remoto o sin lugar y limpia el texto; `Geocoder` pregunta a **Nominatim** (una petición por segundo, agente `Grepleo/x.y.z`) en un hilo, y los resultados —también los «no encontrado»— se guardan en la tabla `geocache`; un fallo de red para el lote y no se guarda.

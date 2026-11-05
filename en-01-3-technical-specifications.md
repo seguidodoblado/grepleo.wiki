@@ -62,6 +62,10 @@ Each radar compares two polygons on the same 0-to-10 scale: **your level** and *
 
 The profile's radars against the **average** demand of the offers you see (all of them, only the high or medium fit ones, or only the low fit ones). An axis' demand is the average among the offers that ask for it and its weight in the overlap is the share of offers that ask for it (`RadarData.weights`); in technical and soft, your side is what you cover of what each offer cites. It is computed in a thread when the tab is opened, with a token to discard old results and a key that avoids recomputing if nothing changed. Details in [Weights & Thresholds](en-01-10-weights-and-thresholds).
 
+## Study plan (`study.py`, `ui/study_links.py`)
+
+`study_plan(market)` ranks the topic radars' axes where the average demand exceeds your level by `share of offers that ask for it × (demand − level)`. `certifications_for(name)` looks up in an own table (`CERTIFICATIONS`, with `LAST_REVIEW`) the topic's certifications or, if it is a platform's service, the platform's (`similar.parents_of`); `course_links(name)` builds the Udemy (`lang=es|en`) and Coursera (`language=Spanish|English`) searches. The application does not query those sites: the “Study” button only opens the addresses in the browser.
+
 ## Map (`geocode.py`, `ui/map_page.py`)
 
 The visible offers as libshumate markers (`gir1.2-shumate-1.0`, optional with a notice) over OpenStreetMap images (no key); in the dark theme the map is inverted with a CSS filter and each marker is inverted again to keep its colour. Each marker is a place, in the colour of the best fit among its offers. `clean_place()` drops what is remote or has no place and cleans the text; `Geocoder` asks **Nominatim** (one request per second, `Grepleo/x.y.z` agent) in a thread, and the results —including “not found” ones— are stored in the `geocache` table; a network failure stops the batch and is not stored.

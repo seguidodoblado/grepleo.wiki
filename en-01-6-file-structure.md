@@ -11,6 +11,7 @@ grepleo/
 │   ├── profiles.py          # Profile, terms with synonyms and offer types
 │   ├── matching.py          # evaluate(): ✓/✗/? criteria and fit
 │   ├── geocode.py           # From an offer's written location to a point (Nominatim, cached) (no GTK)
+│   ├── study.py             # Study plan: official certifications and course searches (no GTK)
 │   ├── market.py            # The market map: radars against the offers' average demand (no GTK)
 │   ├── panorama.py          # Most requested requirements and conclusions
 │   ├── skills.py            # Your skills with a level and how much they cover of what an offer asks (no GTK)
@@ -44,6 +45,7 @@ grepleo/
 │       ├── market_page.py   # The Market tab
 │       ├── radar_panel.py   # The Radar tab: one radar per topic and the overall overlap
 │       ├── radar_legend.py  # Each radar's side legend and the ATS box
+│       ├── study_links.py   # The “Study” button
 │       ├── skills_window.py # The “Skills” window: groups, sliders and level scale
 │       ├── notes_panel.py   # The offer's notes, with deferred saving
 │       ├── tracking_panel.py # The offer's stage, next steps, reminder and history

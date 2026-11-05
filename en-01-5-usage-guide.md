@@ -56,6 +56,10 @@ requested, what you know that no offer mentions, what you master that few offers
 
 The **Market** tab shows your radars against what the offers in the list ask for on average (change the filters in “Offers” and open it again). With the selector you can keep only the high or medium fit ones, or only the **low fit** ones: the radars and their “What you lack most” legend then show everything you would have to learn to reach the offers you do not reach today (your study plan). It shows on which topics you fall short as a whole and which radars are worth keeping: one whose polygon is almost a dot hardly appears in the offers.
 
+## Study plan
+
+Press **Study** next to a skill you lack (in the Overview's “What you lack most often” or in Market's study plan): you see the official certifications of that topic and links that search courses on Udemy and Coursera, in Spanish and English. The certifications table was reviewed in November 2026; check on the official link that it is still current. To see everything you would have to learn to reach the offers that do not fit you today, choose **Only low fit** in Market.
+
 ## Map
 
 The **Map** tab puts the offers in the list on a map (change the filters in “Offers” and open it again). The first time new locations are seen, they are looked up in the background in Nominatim (one per second, so with many distinct locations it takes a few minutes, and next time they are already stored). The points appear as they are found. The colour is the point's best fit and the number is how many offers are there.
