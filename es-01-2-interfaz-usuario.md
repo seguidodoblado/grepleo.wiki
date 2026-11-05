@@ -46,7 +46,7 @@ De arriba abajo:
 
 Barras con los requisitos más pedidos **solo sobre las ofertas con descripción completa**, y debajo conclusiones
 redactadas contando: lo más pedido, lo que conoces y ninguna oferta cita, lo que dominas y pocas ofertas citan, el reparto de encaje, cuántas ofertas son en remoto y
-cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calculados en segundo plano: uno rojo degradado, **Qué te falta más veces** (lo que piden tus ofertas y no cubres), y uno verde, **Tus puntos fuertes** (lo que ya tienes y más piden), con una barra y el número de ofertas por elemento. Al final, en un recuadro azul informativo, las conclusiones de la muestra con la primera resaltada.
+cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calculados en segundo plano: uno rojo degradado, **Qué te falta más veces** (lo que piden tus ofertas y no cubres), y uno verde, **Tus puntos fuertes** (lo que ya tienes y más piden), con una barra y el número de ofertas por elemento. Al final, en un recuadro azul informativo, las conclusiones de la muestra con la primera resaltada; los recuentos (lo más pedido, el encaje, el salario y el remoto) llevan barras de progreso.
 
 ## Mercado
 
