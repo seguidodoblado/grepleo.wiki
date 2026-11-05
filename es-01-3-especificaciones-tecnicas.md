@@ -32,6 +32,8 @@ en local (conservando las ofertas remotas). El salario es la banda mínima del p
 «desde X €» y no puntúa el criterio de salario. Si falla la lista, el error se muestra; si falla una ficha, se conserva el
 resumen marcado como ficha resumida.
 
+> Todos los pesos, créditos y umbrales, con su origen y dónde cambiarlos, están en [Ponderaciones y umbrales](es-01-10-ponderaciones-umbrales).
+
 ## Evaluación (`matching.py`)
 
 Cada criterio da **cumple** (✓), **parcial** (◐), **no cumple** (✗) o **desconocido** (?). Los criterios son lo que

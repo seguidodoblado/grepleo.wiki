@@ -35,6 +35,7 @@ cuenta propia, solo tu token de Apify, y tu perfil no sale del equipo.
 7. [Solución de problemas](es-01-7-solucion-problemas)
 8. [Glosario](es-01-8-glosario)
 9. [Historial de versiones](es-01-9-historial-versiones)
+10. [Ponderaciones y umbrales](es-01-10-ponderaciones-umbrales)
 
 ---
 

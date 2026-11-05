@@ -19,6 +19,7 @@
 - [Solución de problemas](es-01-7-solucion-problemas)
 - [Glosario](es-01-8-glosario)
 - [Historial de versiones](es-01-9-historial-versiones)
+- [Ponderaciones y umbrales](es-01-10-ponderaciones-umbrales)
 
 ---
 
@@ -36,3 +37,4 @@
 - [Troubleshooting](en-01-7-troubleshooting)
 - [Glossary](en-01-8-glossary)
 - [Version History](en-01-9-version-history)
+- [Weights & Thresholds](en-01-10-weights-and-thresholds)

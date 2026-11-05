@@ -32,6 +32,8 @@ location is filtered locally (keeping remote offers). The salary is the portal's
 shown as “from X €” and does not score the salary criterion. If the list fails, the error is shown; if an offer's page
 fails, the summary is kept and marked as a summary card.
 
+> All the weights, credits and thresholds, with their origin and where to change them, are in [Weights & Thresholds](en-01-10-weights-and-thresholds).
+
 ## Evaluation (`matching.py`)
 
 Each criterion gives **met** (✓), **partial** (◐), **not met** (✗) or **unknown** (?). The criteria are what the offer

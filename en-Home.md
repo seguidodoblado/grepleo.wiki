@@ -35,6 +35,7 @@ server or account of its own, just your Apify token, and your profile never leav
 7. [Troubleshooting](en-01-7-troubleshooting)
 8. [Glossary](en-01-8-glossary)
 9. [Version history](en-01-9-version-history)
+10. [Weights & Thresholds](en-01-10-weights-and-thresholds)
 
 ---
 
