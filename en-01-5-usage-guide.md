@@ -47,7 +47,7 @@ offers are re-evaluated instantly.
 ## Overview
 
 It counts the requirements of your catalogue over offers with a full description and writes conclusions: the most
-requested, the nice-to-haves of your profile that no offer mentions, fit distribution, remote and salary. Summary cards are left out of these counts. The conclusions go in a blue box at the bottom, with the first line highlighted.
+requested, what you know that no offer mentions, what you master that few offers mention, fit distribution, remote and salary. Summary cards are left out of these counts. The conclusions go in a blue box at the bottom, with the first line highlighted.
 
 **What you lack most often** lists what your offers ask for and you do not cover: what is neither in your profile nor in your radars, and the radar items with a level below 7. What the high and medium fit offers repeat most comes first, with how many ask for it as a requirement. It is computed in the background and only counts offers with a full description. It is a red card with one bar per item: training in the first ones is what would raise your fit the most.
 

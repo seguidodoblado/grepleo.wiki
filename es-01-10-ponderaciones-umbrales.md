@@ -179,7 +179,7 @@ Los deslizadores del perfil sustituyen tu lado. Todo esto es **Criterio**.
 | Orden de ambos | 1º las ofertas de encaje alto o medio que lo piden, 2º las que lo piden como requisito, 3º el total | — |
 | Punto fuerte | eje de radar con nivel de 7 o más, o una habilidad de «Lo que dominas» o «Lo que conoces» | — |
 | Barras de requisitos | las 20 más citadas | — |
-| Conclusión «tu requisito solo aparece en N» | cuando aparece en menos del **20 %** de las ofertas con detalle | — |
+| Conclusión «Lo que dominas y pocas ofertas citan» | lo que dominas y aparece en menos del **20 %** de las ofertas con detalle; se nombran las 6 menos citadas | `RARE_LISTED` (`panorama.py`) |
 
 ---
 

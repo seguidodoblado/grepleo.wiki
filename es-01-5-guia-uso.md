@@ -47,7 +47,7 @@ se reevalúan al momento.
 ## Panorama
 
 Cuenta los requisitos de tu catálogo en las ofertas con descripción completa y redacta conclusiones: lo más
-pedido, los deseables de tu perfil que ninguna oferta cita, reparto de encaje, remoto y salario. Las fichas resumidas no entran en estas cuentas. Las conclusiones van en un recuadro azul al final, con la primera línea resaltada.
+pedido, lo que conoces y ninguna oferta cita, lo que dominas y pocas ofertas citan, reparto de encaje, remoto y salario. Las fichas resumidas no entran en estas cuentas. Las conclusiones van en un recuadro azul al final, con la primera línea resaltada.
 
 **Qué te falta más veces** lista lo que piden tus ofertas y no cubres: lo que no está en tu perfil ni en tus radares y los elementos de tus radares con nivel menor de 7. Va primero lo que más repiten las ofertas de encaje alto o medio, con cuántas lo piden como requisito. Se calcula en segundo plano y solo cuenta ofertas con descripción completa. Es un cuadro rojo con una barra por elemento: formarte en lo primero es lo que más subiría tu encaje.
 

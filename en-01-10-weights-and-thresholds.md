@@ -178,7 +178,7 @@ The profile's sliders replace your side. All of this is **Judgement**.
 | Order of both | 1st the high or medium fit offers that ask for it, 2nd the ones that ask for it as a requirement, 3rd the total | — |
 | Strength | a radar axis at level 7 or more, or a skill in “What you master” or “What you know” | — |
 | Requirement bars | the 20 most cited | — |
-| Conclusion “your requirement only appears in N” | when it appears in fewer than **20 %** of the offers with detail | — |
+| Conclusion “What you master and few offers mention” | what you master that appears in fewer than **20 %** of the offers with detail; the 6 least cited are named | `RARE_LISTED` (`panorama.py`) |
 
 ---
 
