@@ -14,7 +14,7 @@ si encaja. Grepleo lanza la búsqueda una sola vez, une las ofertas repetidas y 
 - **Búsqueda a la vez en cuatro fuentes**: puesto o palabras clave, ubicación, fecha de publicación y solo remoto.
   Las ofertas se obtienen con *Actors* de la comunidad de [Apify](https://apify.com/) y las repetidas entre
   portales se unifican.
-- **Evaluación con reglas locales** frente a tu perfil: requisitos imprescindibles y deseables (con sinónimos),
+- **Evaluación con reglas locales** frente a tu perfil: lo que pide cada oferta frente a lo que dominas (con sinónimos y crédito por herramientas parecidas),
   experiencia, estudios, idiomas con nivel, salario mínimo, modalidad, ubicación y lo que prefieres no encontrar.
   Resultado: un encaje **Alto, Medio, Bajo o Sin datos**.
 - **Honestidad con lo que falta**: una ficha resumida no trae la descripción completa; lo que no se puede

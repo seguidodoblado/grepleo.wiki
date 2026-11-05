@@ -34,16 +34,18 @@ fails, the summary is kept and marked as a summary card.
 
 ## Evaluation (`matching.py`)
 
-Each criterion gives **met** (✓), **not met** (✗) or **unknown** (?). The criteria are: each must-have and
-nice-to-have requirement, what you prefer to avoid, experience, salary, work mode, location, studies and languages.
+Each criterion gives **met** (✓), **partial** (◐), **not met** (✗) or **unknown** (?). The criteria are what the offer
+**asks for**: each technology of the requirements catalogue (plus what is in your profile and radars) that it mentions, the soft
+skills it mentions, what you prefer to avoid, experience, role level, salary, work mode, location, studies and languages.
+What you have and the offer does not mention does not count.
 
 - Requirements are matched as whole words, ignoring case and accents; synonyms are separated with `|`.
 - Experience is read from texts such as "3 years", "2 to 4 years", "minimum 5" or "no experience".
 - Salaries are normalised to gross annual euros.
 - A **summary card** never counts against you: what can't be checked is "?".
-- Weights: must-have 3, nice-to-have 1, avoid 2, experience/salary/work mode/location/languages 2, studies 1.
-- **Fit**: *High* if the score is ≥ 0.75 and no must-have is missing; *Medium* if ≥ 0.45; *Low* otherwise; *No data*
-  if nothing could be checked.
+- What you have (`_my_skills`): your radar axes with their level, your main skills (level 10) and your secondary ones (7). The credit of an asked skill is `min(level, asked) / asked` (≥ 0.8 counts as covered); if you do not have it but have something similar (`similar.py`, tool groups), 0.6 of the credit of the similar one; a generic term (“Cloud”) is covered by any of its specific ones and “CI” plus “CD” cover “CI/CD”.
+- Weights: skill asked as a requirement (or in the title) 3, as nice-to-have 2, only mentioned 1; soft 1; avoid 2; experience 3 (if 1 or 2 years are missing it covers 0.6 or 0.3); role level 3; salary/work mode/location/languages 2; studies 1.
+- **Fit**: the score is the sum of weight × credit over the sum of weights; *High* ≥ 0.80, *Medium* ≥ 0.55, *Low* otherwise, *No data* if nothing could be checked. A gap subtracts but does not fix the fit. If what is asked in skills weighs less than 6, the difference counts as not covered, so an offer that specifies nothing cannot be High on its conditions alone.
 
 ## Skills radars (`radar.py`, `ui/radar_view.py`, `ui/radar_panel.py`, `ui/radar_editor.py`)
 

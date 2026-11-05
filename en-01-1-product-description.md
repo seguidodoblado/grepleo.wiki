@@ -13,7 +13,7 @@ meet (✓), what you don't (✗) and what cannot be known (?).
 
 - **One search, four sources**: position or keywords, location, publication date and remote only. Offers are
   fetched with community *Actors* from [Apify](https://apify.com/), and offers repeated across portals are merged.
-- **Local rule-based evaluation** against your profile: must-have and nice-to-have requirements (with synonyms),
+- **Local rule-based evaluation** against your profile: what each offer asks for against what you master (with synonyms and credit for similar tools),
   experience, studies, languages with level, minimum salary, work mode, location and what you'd rather not find.
   Result: a **High, Medium, Low or No data** fit.
 - **Honest about what is missing**: a summary card has no full description; what can't be checked stays "?" and

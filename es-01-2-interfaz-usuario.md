@@ -28,7 +28,7 @@ De arriba abajo:
     estudios y la fecha;
   - el **encaje** con su color, el tipo de oferta y los avisos de **ficha resumida** o **posiblemente cerrada**
     (el **salario estimado** se marca en la línea de datos);
-  - los **criterios** en tres grupos (**habilidades técnicas**, **habilidades blandas** y **condiciones**: experiencia, estudios, salario, modalidad y ubicación), uno por línea, con ✓ / ✗ / ? en su color y el motivo (lo que se cumple, en verde, y lo que no, en rojo, también el texto); lo que no se cumple sale en rojo, y un requisito **imprescindible** que falta, con toda la línea resaltada en rojo;
+  - los **criterios** en tres grupos (**habilidades técnicas**, **habilidades blandas** y **condiciones**: experiencia, estudios, salario, modalidad y ubicación), uno por línea, con ✓ / ◐ / ✗ / ? en su color y el motivo (lo que se cumple, en verde; lo que cubres en parte, en naranja; y lo que no, en rojo, también el texto); un requisito que la oferta pide como **imprescindible** y te falta sale con toda la línea resaltada en rojo;
   - la **descripción completa**, sin recortar, dividida en secciones (Requisitos, Se valorará, Ofrecemos…) y
     viñetas, con **lo que pides en tu perfil resaltado en verde** y **lo que prefieres evitar en rojo**.
 
@@ -51,7 +51,7 @@ cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calc
 ## Editor de perfil
 
 Nombre, quién eres, años de experiencia, estudios (Sin indicar, FP, Grado, Máster), idiomas con nivel A1–C2,
-salario mínimo bruto anual, **habilidades técnicas** y **habilidades blandas** (cada una con sus imprescindibles y deseables, en dos columnas), lo que prefieres que no aparezca, modalidades aceptadas,
+salario mínimo bruto anual, **habilidades técnicas** y **habilidades blandas** (cada una con «Lo que dominas» y «Lo que conoces», en dos columnas), lo que prefieres que no aparezca, modalidades aceptadas,
 ubicaciones, tipos de oferta y notas, y una sección **Currículum** (nombre completo, correo, teléfono, **perfiles profesionales** (LinkedIn, GitHub, GitLab, Stack Overflow, web, Behance, Medium y Bluesky, cada uno con su icono y su casilla: basta el nombre de usuario o pegar la dirección, que se limpia sola y avisa si es de otra plataforma) y otros enlaces —uno por línea—, que el CV base junta en una sola línea con su nombre y separados por « · », experiencia profesional, formación y, opcionalmente, un CV que ya tengas). En **Radar general** fijas con deslizadores (0 a 10) cómo te valoras en cada eje, con una vista previa; lo que no toques sigue saliendo de los datos del perfil y **Recalcular desde el perfil** lo restablece. En **Radares por temas** añades radares propios: cada uno con un nombre, de 3 a 8 elementos (uno por línea, con sinónimos y tu nivel: `AWS|amazon web services = 8`) y su vista previa; **Proponer radares desde mis habilidades** los agrupa por temas a partir de tus requisitos. La ventana es independiente y se puede **maximizar** (con el botón de su barra de título) o redimensionar; mientras está abierta, la principal queda bloqueada: las cajas de texto crecen con ella y los botones Cancelar y Guardar siempre quedan a la vista. Los detalles están en [Guía de uso](es-01-5-guia-uso).
 
 ## Preferencias

@@ -6,10 +6,11 @@
 | **Apify** | Plataforma donde se ejecutan los Actors; se paga por uso y el plan gratuito da 5 $ al mes. |
 | **Token** | Clave personal de Apify. Grepleo la guarda en el llavero del sistema. |
 | **Perfil** | Tus criterios: requisitos, experiencia, estudios, idiomas, salario, modalidad y ubicación. |
-| **Imprescindible / deseable** | Requisito que debe aparecer (pesa más) / que suma si aparece. |
+| **Lo que dominas / lo que conoces** | Tus habilidades principales (nivel 10) y secundarias (7); el encaje las compara con lo que pide cada oferta. |
+| **Cubierto en parte (◐)** | Lo que la oferta pide y cubres a medias: tu nivel es menor, o tienes algo parecido (otra nube, otro CI/CD…). |
 | **Sinónimos** | Otras formas de nombrar un requisito, separadas por `\|` (`Power BI\|PBI`). |
 | **Tipo de oferta** | Etiqueta tuya (por ejemplo «Data PO») que se asigna por palabras clave. |
-| **✓ / ✗ / ?** | Cumple / no cumple / no se puede saber. |
+| **✓ / ◐ / ✗ / ?** | Cumple / cubierto en parte / no cumple / no se puede saber. |
 | **Encaje** | Resumen de la evaluación: Alto, Medio, Bajo o Sin datos. |
 | **Ficha resumida** | Oferta sin descripción completa; no cuenta en contra. |
 | **Hueco** | Algo que piden tus ofertas y no cubres: no está en tu perfil o está en un radar con nivel menor de 7. |

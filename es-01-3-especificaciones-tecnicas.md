@@ -34,16 +34,18 @@ resumen marcado como ficha resumida.
 
 ## Evaluación (`matching.py`)
 
-Cada criterio da **cumple** (✓), **no cumple** (✗) o **desconocido** (?). Los criterios son: cada requisito
-imprescindible y deseable, lo que prefieres evitar, experiencia, salario, modalidad, ubicación, estudios e idiomas.
+Cada criterio da **cumple** (✓), **parcial** (◐), **no cumple** (✗) o **desconocido** (?). Los criterios son lo que
+**pide la oferta**: cada tecnología del catálogo de requisitos (más lo de tu perfil y tus radares) que cita, las habilidades
+blandas que cita, lo que prefieres evitar, experiencia, nivel del puesto, salario, modalidad, ubicación, estudios e idiomas.
+Lo que tienes y la oferta no cita no cuenta.
 
 - Los requisitos se buscan por palabra completa, sin distinguir mayúsculas ni tildes; los sinónimos se separan con `|`.
 - La experiencia se lee de textos como «3 años», «de 2 a 4 años», «mínimo 5» o «sin experiencia».
 - Los salarios se normalizan a euros brutos anuales.
 - Una **ficha resumida** nunca cuenta en contra: lo que no se puede comprobar es «?».
-- Pesos: imprescindible 3, deseable 1, evitar 2, experiencia/salario/modalidad/ubicación/idiomas 2, estudios 1.
-- **Encaje**: *Alto* si la puntuación es ≥ 0,75 y no falta ningún imprescindible; *Medio* si es ≥ 0,45; *Bajo* en otro caso;
-  *Sin datos* si no se pudo comprobar nada.
+- Lo que tienes (`_my_skills`): los ejes de tus radares con su nivel, las habilidades principales (nivel 10) y las secundarias (7). El crédito de una habilidad pedida es `min(nivel, lo que pide) / lo que pide` (≥ 0,8 cuenta como cubierto); si no la tienes pero sí algo parecido (`similar.py`, grupos de herramientas), 0,6 del crédito de lo parecido; un término genérico («Cloud») lo cubre cualquiera de sus concreciones y «CI» más «CD» cubren «CI/CD».
+- Pesos: habilidad pedida como requisito (o en el título) 3, como deseable 2, solo mencionada 1; blanda 1; evitar 2; experiencia 3 (si faltan 1 o 2 años cubre 0,6 o 0,3); nivel del puesto 3; salario/modalidad/ubicación/idiomas 2; estudios 1.
+- **Encaje**: la puntuación es la suma de peso × crédito entre la suma de pesos; *Alto* ≥ 0,80, *Medio* ≥ 0,55, *Bajo* en otro caso, *Sin datos* si no se pudo comprobar nada. Un hueco resta pero no fija el encaje. Si lo pedido en habilidades pesa menos de 6, la diferencia cuenta como no cubierta, para que una oferta que no concreta nada no sea Alto solo por sus condiciones.
 
 ## Radares de competencias (`radar.py`, `ui/radar_view.py`, `ui/radar_panel.py`, `ui/radar_editor.py`)
 

@@ -6,10 +6,11 @@
 | **Apify** | The platform where Actors run; pay per use, with $5 per month on the free plan. |
 | **Token** | Your personal Apify key. Grepleo stores it in the system keyring. |
 | **Profile** | Your criteria: requirements, experience, studies, languages, salary, work mode and location. |
-| **Must-have / nice-to-have** | A requirement that must appear (weighs more) / one that adds up if it appears. |
+| **What you master / what you know** | Your main (level 10) and secondary (7) skills; the fit compares them with what each offer asks for. |
+| **Partly covered (◐)** | What the offer asks for and you cover halfway: your level is lower, or you have something similar (another cloud, another CI/CD…). |
 | **Synonyms** | Other ways to name a requirement, separated by `\|` (`Power BI\|PBI`). |
 | **Offer type** | Your own label (for example "Data PO") assigned by keywords. |
-| **✓ / ✗ / ?** | Met / not met / can't be known. |
+| **✓ / ◐ / ✗ / ?** | Met / partly covered / not met / can't be known. |
 | **Fit** | Summary of the evaluation: High, Medium, Low or No data. |
 | **Summary card** | An offer without a full description; it doesn't count against you. |
 | **Gap** | Something your offers ask for and you do not cover: it is not in your profile or it is in a radar with a level below 7. |

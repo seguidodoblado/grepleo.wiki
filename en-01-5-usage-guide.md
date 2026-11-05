@@ -8,8 +8,8 @@
 
 ## Creating a profile
 
-- **Hard skills**, with **Must-haves** (one requirement per line; synonyms are separated with `|`: `Power BI|powerbi|PBI`) and **Nice-to-haves** (they add up, but their absence doesn't rule an offer out).
-- **Soft skills** (leadership, teamwork, communication…), also with their must-haves and nice-to-haves. They score like the technical ones, but appear in their own group in the offer panel.
+- **Hard skills**, with **What you master** (one item per line; synonyms are separated with `|`: `Power BI|powerbi|PBI`) and **What you know** (secondary). They are what *you have*: the fit compares them with what each offer asks for. If something is in a radar, the radar level rules.
+- **Soft skills** (leadership, teamwork, communication…), the same. They appear in their own group in the offer panel.
 - **I'd rather not find**: what subtracts (for example `on-call`).
 - **Years of experience**, **studies** (Not specified, Vocational, Degree, Master) and **languages** with level A1–C2
   (`English C1, French B1`).
@@ -36,8 +36,9 @@ offers are re-evaluated instantly.
 
 ## Reading the results
 
-- **✓** the criterion is met, **✗** it isn't, **?** it can't be known (the offer doesn't say, or it is a summary card).
-- **High fit**: scores high and no must-have is missing. **Medium** and **Low** by the rest. **No data**: nothing to check.
+- **✓** the criterion is met, **◐** you cover it in part (your level is lower than asked, or you have something similar: another cloud, another CI/CD…), **✗** it isn't, **?** it can't be known (the offer doesn't say, or it is a summary card).
+- The criteria are **what the offer asks for**: each technology it mentions, with more weight if it asks for it as a requirement. What you have and the offer does not mention does not count against you, and a gap **subtracts but does not rule out**: companies ask for ideal profiles and then give way.
+- **High fit** (≥ 80 %), **Medium** (≥ 55 %) and **Low**. **No data**: nothing to check. Hovering over the fit shows what you lack most.
 - A **summary card** (an offer whose source does not bring the full description) has none: its requirements stay "?" and don't count against you.
 - Mark each offer as **Favourite**, **Applied** or **Discarded**; by default the **candidates** (every offer you haven't discarded) are shown.
 - **Tailoring your CV to an offer**: fill in the **Curriculum vitae** section of your profile (or choose a CV you already have), pick the offer and press **Tailor CV**. A window opens with a terminal running your AI CLI (`claude` by default; set it in Preferences with `{prompt}`, for example `codex {prompt}` or `opencode --prompt {prompt}`) with a defined message: tailor your base CV to the offer without inventing anything, in an ATS-friendly format, and write it to `cv-adaptado.md`. When it exists, **Save CV as…** saves it as Markdown or as an `.html` page to print or save as PDF from the browser; **Open folder** opens that offer's folder, where previous versions are kept. The message is edited in Preferences and can be reset. It needs `gir1.2-vte-3.91`.

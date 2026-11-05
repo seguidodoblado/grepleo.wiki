@@ -8,8 +8,8 @@
 
 ## Crear un perfil
 
-- **Habilidades técnicas**, con **Imprescindibles** (un requisito por línea; los sinónimos se separan con `|`: `Power BI|powerbi|PBI`) y **Deseables** (suman, pero su ausencia no descarta la oferta).
-- **Habilidades blandas** (liderazgo, trabajo en equipo, comunicación…), también con sus imprescindibles y deseables. Puntúan igual que las técnicas, pero en el panel de la oferta salen en su propio grupo.
+- **Habilidades técnicas**, con **Lo que dominas** (un elemento por línea; los sinónimos se separan con `|`: `Power BI|powerbi|PBI`) y **Lo que conoces** (secundario). Son lo que *tú tienes*: el encaje compara esto con lo que pide cada oferta. Si algo está en un radar, manda el nivel del radar.
+- **Habilidades blandas** (liderazgo, trabajo en equipo, comunicación…), igual. En el panel de la oferta salen en su propio grupo.
 - **Prefiero que no aparezcan**: lo que restaría (por ejemplo `guardias`).
 - **Años de experiencia**, **estudios** (Sin indicar, FP, Grado, Máster) e **idiomas** con nivel A1–C2
   (`Inglés C1, Francés B1`).
@@ -36,8 +36,9 @@ se reevalúan al momento.
 
 ## Leer los resultados
 
-- **✓** el criterio se cumple, **✗** no se cumple, **?** no se puede saber (la oferta no lo dice o es una ficha resumida).
-- **Encaje Alto**: puntúa alto y no falta ningún imprescindible. **Medio** y **Bajo** según el resto. **Sin datos**: no hubo nada que comprobar.
+- **✓** el criterio se cumple, **◐** lo cubres en parte (tu nivel es menor que lo que pide, o tienes algo parecido: otra nube, otro CI/CD…), **✗** no se cumple, **?** no se puede saber (la oferta no lo dice o es una ficha resumida).
+- Los criterios son **lo que pide la oferta**: cada tecnología que cita, con más peso si la pide como requisito. Lo que tienes y la oferta no cita no cuenta en contra, y un hueco **resta pero no descarta**: las empresas piden perfiles ideales y luego ceden.
+- **Encaje Alto** (≥ 80 %), **Medio** (≥ 55 %) y **Bajo**. **Sin datos**: no hubo nada que comprobar. Al pasar el ratón por el encaje sale lo que más te falta.
 - Una **ficha resumida** (una oferta cuya fuente no trae la descripción completa) no la tiene: sus requisitos quedan en «?» y no cuentan en contra.
 - Marca cada oferta como **Favorita**, **Postulada** o **Descartada**; por defecto se ven las **candidatas** (todas las que no has descartado).
 - **Adaptar tu CV a una oferta**: rellena la sección **Currículum** de tu perfil (o elige un CV que ya tengas), elige la oferta y pulsa **Adaptar CV**. Se abre una ventana con un terminal donde corre tu CLI de IA (por defecto `claude`; configúrala en Preferencias con `{prompt}`, por ejemplo `codex {prompt}` u `opencode --prompt {prompt}`) con un mensaje definido: adapta tu CV base a la oferta sin inventar nada, en un formato apto para ATS, y lo escribe en `cv-adaptado.md`. Cuando exista, **Guardar CV como…** lo guarda en Markdown o como página `.html` para imprimir o guardar en PDF desde el navegador; **Abrir carpeta** abre la carpeta de esa oferta, donde se conservan las versiones anteriores. El mensaje se edita en Preferencias y puedes restablecerlo. Necesita `gir1.2-vte-3.91`.
