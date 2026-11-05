@@ -58,7 +58,7 @@ La pestaña **Mercado** muestra tus radares frente a lo que piden, de media, las
 
 ## Plan de estudio
 
-La columna «Tu nivel → lo que piden» va en **verde** (cubres el 75 % o más), **naranja** (45 % o más) o **rojo** (menos): lo rojo es lo que más conviene reforzar.
+Cada fila va coloreada según el **porcentaje de ofertas que la piden**, comparado con el mayor: **rojo** desde 2/3 (lo que más piden), **naranja** desde 1/3 y **verde** por debajo.
 
 Pulsa **Estudiar** junto a una habilidad que te falta (en «Qué te falta más veces» del Panorama o en el plan de estudio de Mercado): ves las certificaciones oficiales de ese tema y enlaces que buscan cursos en Udemy y Coursera, en español y en inglés. La tabla de certificaciones se revisó en noviembre de 2026; comprueba en el enlace oficial que sigue vigente. Para ver todo lo que habría que aprender para llegar a las ofertas que hoy no te encajan, elige **Solo encaje bajo** en Mercado.
 
