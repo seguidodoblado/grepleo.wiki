@@ -6,7 +6,7 @@
 | **Apify** | Plataforma donde se ejecutan los Actors; se paga por uso y el plan gratuito da 5 $ al mes. |
 | **Token** | Clave personal de Apify. Grepleo la guarda en el llavero del sistema. |
 | **Perfil** | Tus criterios: requisitos, experiencia, estudios, idiomas, salario, modalidad y ubicación. |
-| **Lo que dominas / lo que conoces** | Tus habilidades principales (nivel 10) y secundarias (7); el encaje las compara con lo que pide cada oferta. |
+| **Lo que dominas / lo que conoces** | Tus habilidades principales (con tu nivel técnico general, 10 si no lo has tocado) y secundarias (el 70 % de él); el encaje las compara con lo que pide cada oferta. |
 | **Cubierto en parte (◐)** | Lo que la oferta pide y cubres a medias: tu nivel es menor, o tienes algo parecido (otra nube, otro CI/CD…). |
 | **Sinónimos** | Otras formas de nombrar un requisito, separadas por `\|` (`Power BI\|PBI`). |
 | **Tipo de oferta** | Etiqueta tuya (por ejemplo «Data PO») que se asigna por palabras clave. |
