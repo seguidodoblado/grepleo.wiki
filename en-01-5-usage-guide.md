@@ -55,7 +55,7 @@ requested, what you know that no offer mentions, what you master that few offers
 
 ## Market
 
-The **Market** tab shows your radars against what the offers in the list ask for on average (change the filters in “Offers” and open it again). With the selector you can keep only the high or medium fit ones. It shows on which topics you fall short as a whole and which radars are worth keeping: one whose polygon is almost a dot hardly appears in the offers.
+The **Market** tab shows your radars against what the offers in the list ask for on average (change the filters in “Offers” and open it again). With the selector you can keep only the high or medium fit ones, or only the **low fit** ones: the radars and their “What you lack most” legend then show everything you would have to learn to reach the offers you do not reach today (your study plan). It shows on which topics you fall short as a whole and which radars are worth keeping: one whose polygon is almost a dot hardly appears in the offers.
 
 ## Exporting
 

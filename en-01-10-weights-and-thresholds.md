@@ -163,7 +163,7 @@ The profile's sliders replace your side. All of this is **Judgement**.
 | An axis' demand | the **average among the offers that ask for it** (same 5, 7 and 10 scale) |
 | An axis' weight in the overlap | the **share of offers that ask for it** (0 to 1): what few offers ask for weighs little |
 | Overlap | `Σ min(your level, demand) × weight / Σ demand × weight` |
-| Offers that count | only the ones with a full description, among the ones you see or only the high or medium fit ones |
+| Offers that count | only the ones with a full description, among the ones you see, only the high or medium fit ones or only the low fit ones |
 | Colours | the minimap's (75 % and 45 %) |
 
 ---

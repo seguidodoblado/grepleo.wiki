@@ -50,7 +50,7 @@ cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calc
 
 ## Mercado
 
-Tus radares (el general y los de tema) frente a lo que piden, **de media, las ofertas que ves** (o solo las de encaje alto o medio, con el selector de arriba). Arriba, cuánto de lo que piden cubres; después, el minimapa de miniaturas y una tarjeta por radar con su leyenda. La demanda de cada eje es la media **entre las ofertas que lo piden**, y la nota del eje dice en qué porcentaje de ofertas aparece. Ese porcentaje es también el peso del eje en el solape: lo que piden pocas ofertas pesa poco. Se calcula en segundo plano al abrir la pestaña; los filtros se cambian en «Ofertas».
+Tus radares (el general y los de tema) frente a lo que piden, **de media, las ofertas que ves** (o solo las de encaje alto o medio, o solo las de **encaje bajo**, con el selector de arriba: lo que te falta para llegar a esas ofertas es tu plan de estudio). Arriba, cuánto de lo que piden cubres; después, el minimapa de miniaturas y una tarjeta por radar con su leyenda. La demanda de cada eje es la media **entre las ofertas que lo piden**, y la nota del eje dice en qué porcentaje de ofertas aparece. Ese porcentaje es también el peso del eje en el solape: lo que piden pocas ofertas pesa poco. Se calcula en segundo plano al abrir la pestaña; los filtros se cambian en «Ofertas».
 
 ## Editor de perfil
 
