@@ -157,6 +157,18 @@ Los deslizadores del perfil sustituyen tu lado. Todo esto es **Criterio**.
 
 ---
 
+### Mercado (`market.py`)
+
+| Qué | Valor |
+|---|---|
+| Demanda de un eje | la **media entre las ofertas que lo piden** (con la misma escala de 5, 7 y 10) |
+| Peso de un eje en el solape | la **parte de las ofertas que lo piden** (0 a 1): lo que piden pocas ofertas pesa poco |
+| Solape | `Σ mín(tu nivel, demanda) × peso / Σ demanda × peso` |
+| Ofertas que cuentan | solo las de descripción completa, de las que ves o solo las de encaje alto o medio |
+| Colores | los del minimapa (75 % y 45 %) |
+
+---
+
 ## 5. Panorama, huecos y puntos fuertes (`gaps.py`, `panorama.py`)
 
 | Qué | Valor | Constante |

@@ -10,7 +10,7 @@ De arriba abajo:
    **Guardar** y borrar). La entrada «(Búsqueda nueva)» limpia el formulario y la última búsqueda se recupera al abrir.
 3. **Formulario de búsqueda**: *Puesto o palabras clave*, ubicación, fecha de publicación (cualquiera, últimas 24
    horas, última semana, último mes), **Solo remoto**, ofertas por fuente, las casillas de las fuentes (cada una con su icono) y el botón **Buscar**. Debajo se muestra el **coste estimado** en Apify.
-4. **Pestañas «Ofertas» y «Panorama»**.
+4. **Pestañas «Ofertas», «Panorama» y «Mercado»**.
 
 ## Ofertas
 
@@ -47,6 +47,10 @@ De arriba abajo:
 Barras con los requisitos más pedidos **solo sobre las ofertas con descripción completa**, y debajo conclusiones
 redactadas contando: lo más pedido, los deseables de tu perfil que ninguna oferta cita, el reparto de encaje, cuántas ofertas son en remoto y
 cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calculados en segundo plano: uno rojo degradado, **Qué te falta más veces** (lo que piden tus ofertas y no cubres), y uno verde, **Tus puntos fuertes** (lo que ya tienes y más piden), con una barra y el número de ofertas por elemento. Al final, en un recuadro azul informativo, las conclusiones de la muestra con la primera resaltada.
+
+## Mercado
+
+Tus radares (el general y los de tema) frente a lo que piden, **de media, las ofertas que ves** (o solo las de encaje alto o medio, con el selector de arriba). Arriba, cuánto de lo que piden cubres; después, el minimapa de miniaturas y una tarjeta por radar con su leyenda. La demanda de cada eje es la media **entre las ofertas que lo piden**, y la nota del eje dice en qué porcentaje de ofertas aparece. Ese porcentaje es también el peso del eje en el solape: lo que piden pocas ofertas pesa poco. Se calcula en segundo plano al abrir la pestaña; los filtros se cambian en «Ofertas».
 
 ## Editor de perfil
 

@@ -53,6 +53,10 @@ requested, the nice-to-haves of your profile that no offer mentions, fit distrib
 
 **Your strengths** is the opposite green card: what you already have (radar items at level 7 or more and your hard skills) ordered by how many offers ask for it, so you highlight it in your CV and in interviews. “CI” and “CD” listed separately count as “CI/CD”.
 
+## Market
+
+The **Market** tab shows your radars against what the offers in the list ask for on average (change the filters in “Offers” and open it again). With the selector you can keep only the high or medium fit ones. It shows on which topics you fall short as a whole and which radars are worth keeping: one whose polygon is almost a dot hardly appears in the offers.
+
 ## Exporting
 
 **Export → HTML report…** produces a single file that opens in any browser and can be sent on; **CSV table…** a

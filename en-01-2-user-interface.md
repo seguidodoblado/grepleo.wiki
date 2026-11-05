@@ -11,7 +11,7 @@ From top to bottom:
 3. **Search form**: *Position or keywords*, location, publication date (any, last 24 hours, last week, last month),
    **Remote only**, offers per source, the source checkboxes (each with its icon) and the **Search** button.
    The **estimated cost** on Apify is shown below.
-4. **"Offers" and "Overview" tabs.**
+4. **"Offers", "Overview" and "Market" tabs.**
 
 ## Offers
 
@@ -44,6 +44,10 @@ From top to bottom:
 Bars with the most requested requirements **over offers with a full description only**, and below them conclusions
 written by counting: the most requested, the nice-to-haves of your profile that no offer mentions, the fit distribution, how many offers are remote and
 how many publish a salary. Between the bars and the conclusions, two cards computed in the background: a red gradient one, **What you lack most often** (what your offers ask for and you do not cover), and a green one, **Your strengths** (what you already have and they ask for most), with a bar and the number of offers per item. At the bottom, in a blue information box, the conclusions about the sample with the first one highlighted.
+## Market
+
+Your radars (the general one and the topic ones) against what **the offers you see ask for on average** (or only the high or medium fit ones, with the selector at the top). At the top, how much of what they ask for you cover; then the thumbnail minimap and one card per radar with its legend. Each axis' demand is the average **among the offers that ask for it**, and the axis note says in what percentage of offers it appears. That percentage is also the axis' weight in the overlap: what few offers ask for weighs little. It is computed in the background when the tab is opened; filters are changed in “Offers”.
+
 ## Profile editor
 Name, who you are, years of experience, studies (Not specified, Vocational, Degree, Master), languages with level
 A1–C2, minimum gross annual salary, **hard skills** and **soft skills** (each with “What you master” and “What you know”, in two columns), what you'd rather not find, accepted work modes,

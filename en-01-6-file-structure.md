@@ -10,6 +10,7 @@ grepleo/
 │   ├── textutil.py          # Normalisation, term matching, years, studies, languages and work mode
 │   ├── profiles.py          # Profile, terms with synonyms and offer types
 │   ├── matching.py          # evaluate(): ✓/✗/? criteria and fit
+│   ├── market.py            # The market map: radars against the offers' average demand (no GTK)
 │   ├── panorama.py          # Most requested requirements and conclusions
 │   ├── similar.py           # Similar tools and generic terms for the partial credit (no GTK)
 │   ├── gaps.py              # What you lack most often and your strengths against the offers (no GTK)
@@ -36,6 +37,7 @@ grepleo/
 │       ├── assistant_window.py # Embedded terminal with your AI CLI and CV saving
 │       ├── radar_view.py    # A radar widget (Cairo)
 │       ├── radar_minimap.py # The minimap: one thumbnail per radar with its overlap
+│       ├── market_page.py   # The Market tab
 │       ├── radar_panel.py   # The Radar tab: one radar per topic and the overall overlap
 │       ├── radar_legend.py  # Each radar's side legend and the ATS box
 │       ├── radar_editor.py  # The editor of the profile's radars by topic

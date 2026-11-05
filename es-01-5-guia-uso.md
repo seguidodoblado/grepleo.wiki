@@ -53,6 +53,10 @@ pedido, los deseables de tu perfil que ninguna oferta cita, reparto de encaje, r
 
 **Tus puntos fuertes** es el cuadro verde contrario: lo que ya tienes (ejes de radar con nivel de 7 o más y tus habilidades técnicas) ordenado por cuántas ofertas lo piden, para que lo destaques en el CV y en las entrevistas. «CI» y «CD» por separado se cuentan como «CI/CD».
 
+## Mercado
+
+La pestaña **Mercado** muestra tus radares frente a lo que piden, de media, las ofertas que ves en la lista (cambia los filtros en «Ofertas» y vuelve a abrirla). Con el selector puedes quedarte solo con las de encaje alto o medio. Sirve para ver en qué temas te quedas corto en conjunto y qué radares te aportan: uno cuyo polígono es casi un punto casi no aparece en las ofertas.
+
 ## Exportar
 
 **Exportar → Informe HTML…** genera un fichero único que se abre en cualquier navegador y se puede enviar; **Tabla
