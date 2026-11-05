@@ -39,6 +39,6 @@ si encaja. Grepleo lanza la búsqueda una sola vez, une las ofertas repetidas y 
 ## Para quién es
 
 Para quien busca empleo de un puesto concreto y quiere comparar muchas ofertas con sus propios criterios. Es un
-proyecto personal con el código público, licenciado bajo GPL-3.0 o posterior.
+proyecto personal con el código público, licenciado bajo PolyForm Noncommercial 1.0.0 (uso libre no comercial).
 
 Ver también: [Interfaz de usuario](es-01-2-interfaz-usuario), [Guía de uso](es-01-5-guia-uso).

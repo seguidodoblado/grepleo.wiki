@@ -65,7 +65,7 @@ The project is personal, but the code is public. Bug reports and suggestions can
 
 ## 📄 License
 
-This project is distributed under the GNU General Public License, version 3 or later (`COPYING` in the repository).
+This project is distributed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) (`COPYING` in the repository): free use for noncommercial purposes.
 
 ---
 

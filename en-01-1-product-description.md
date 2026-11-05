@@ -38,6 +38,6 @@ meet (✓), what you don't (✗) and what cannot be known (?).
 ## Who it is for
 
 Anyone looking for a specific position who wants to compare many offers against their own criteria. It is a
-personal project with public code, licensed under GPL-3.0 or later.
+personal project with public code, licensed under PolyForm Noncommercial 1.0.0 (free for noncommercial use).
 
 See also: [User interface](en-01-2-user-interface), [Usage guide](en-01-5-usage-guide).

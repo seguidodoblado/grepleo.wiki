@@ -66,7 +66,7 @@ El proyecto es personal, pero el código es público. Los informes de fallos y l
 
 ## 📄 Licencia
 
-Este proyecto se distribuye bajo la GNU General Public License, versión 3 o posterior (`COPYING` en el repositorio).
+Este proyecto se distribuye bajo la [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) (`COPYING` en el repositorio): uso libre para fines no comerciales.
 
 ---
 

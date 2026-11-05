@@ -4,7 +4,7 @@
 
 - Python 3 con GTK 4 (≥ 4.10) y PyGObject; `keyring` para el token (`python3-keyring`)
 - Red con `urllib` de la biblioteca estándar; sin otras dependencias de Python
-- Datos en SQLite (`sqlite3`); i18n con `gettext`; licencia GPL-3.0 o posterior
+- Datos en SQLite (`sqlite3`); i18n con `gettext`; licencia PolyForm Noncommercial 1.0.0
 - Identificador de la aplicación: `io.github.seguidodoblado.Grepleo`
 
 ## Fuentes de ofertas (Apify)

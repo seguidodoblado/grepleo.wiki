@@ -4,7 +4,7 @@
 
 - Python 3 with GTK 4 (≥ 4.10) and PyGObject; `keyring` for the token (`python3-keyring`)
 - Network through the standard library's `urllib`; no other Python dependencies
-- Data in SQLite (`sqlite3`); i18n with `gettext`; GPL-3.0-or-later licence
+- Data in SQLite (`sqlite3`); i18n with `gettext`; PolyForm Noncommercial 1.0.0 licence
 - Application ID: `io.github.seguidodoblado.Grepleo`
 
 ## Job sources (Apify)
