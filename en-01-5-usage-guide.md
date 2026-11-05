@@ -58,6 +58,8 @@ The **Market** tab shows your radars against what the offers in the list ask for
 
 ## Study plan
 
+The “Your level → asked” column is **green** (you cover 75 % or more), **orange** (45 % or more) or **red** (less): red is what is most worth strengthening.
+
 Press **Study** next to a skill you lack (in the Overview's “What you lack most often” or in Market's study plan): you see the official certifications of that topic and links that search courses on Udemy and Coursera, in Spanish and English. The certifications table was reviewed in November 2026; check on the official link that it is still current. To see everything you would have to learn to reach the offers that do not fit you today, choose **Only low fit** in Market.
 
 ## Map
