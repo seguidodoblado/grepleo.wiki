@@ -58,6 +58,14 @@ Each radar compares two polygons on the same 0-to-10 scale: **your level** and *
 - **Propose** (`suggest_radars`): groups the profile's technical skills into Cloud, Languages, Data, Methodologies and tools, and Systems and networks (topics with fewer than three elements are gathered under “Other skills”), and the soft ones apart; must-haves start at 7 and nice-to-haves at 5.
 - They are drawn with Cairo (`python3-gi-cairo`): rings and axes, your polygon with a radial gradient that intensifies towards the edges and the offer's on top, dashed and in its fit colour. A 0 or “?” value is drawn with a minimum radius (`drawn_value`) so the radar is always a complete polygon and does not collapse into a line; the real value stays in the tooltip and in the overlap, and an axis without data carries a hollow circle and “?” in its label.
 
+## Market (`market.py`, `ui/market_page.py`)
+
+The profile's radars against the **average** demand of the offers you see (all of them, only the high or medium fit ones, or only the low fit ones). An axis' demand is the average among the offers that ask for it and its weight in the overlap is the share of offers that ask for it (`RadarData.weights`); in technical and soft, your side is what you cover of what each offer cites. It is computed in a thread when the tab is opened, with a token to discard old results and a key that avoids recomputing if nothing changed. Details in [Weights & Thresholds](en-01-10-weights-and-thresholds).
+
+## Map (`geocode.py`, `ui/map_page.py`)
+
+The visible offers as libshumate markers (`gir1.2-shumate-1.0`, optional with a notice) over OpenStreetMap images (no key); in the dark theme the map is inverted with a CSS filter and each marker is inverted again to keep its colour. Each marker is a place, in the colour of the best fit among its offers. `clean_place()` drops what is remote or has no place and cleans the text; `Geocoder` asks **Nominatim** (one request per second, `Grepleo/x.y.z` agent) in a thread, and the results —including “not found” ones— are stored in the `geocache` table; a network failure stops the batch and is not stored.
+
 ## Estimated ATS compatibility (`ats.py`)
 
 An ATS (*applicant tracking system*) is the program many companies use to screen CVs before a person reads them. **There is no published success percentage**: each company configures its own. Grepleo computes locally an **explainable estimate** from what those filters usually look at:
@@ -86,7 +94,7 @@ It uses no API or Apify: it opens **your own AI CLI** in an embedded terminal (V
 ## Local data
 
 - Settings: `~/.config/grepleo/settings.json` (language, theme, maximum spend —default $1— and the offer panel's tab).
-- Database: `~/.local/share/grepleo/grepleo.db` (profiles, searches, offers, results and each offer's follow-up: notes, reminder, stage, next steps and history in the `events` table).
+- Database: `~/.local/share/grepleo/grepleo.db` (profiles, searches, offers, results and each offer's follow-up: notes, reminder, stage, next steps and history in the `events` table, and the locations already looked up for the map in `geocache`). When a database from before per-skill levels is opened, a copy is left (`grepleo.db.antes-de-niveles`) and the profiles are migrated.
 - The Apify token goes to the **system keyring** (service `grepleo`), never to a file.
 
 ## Spending control

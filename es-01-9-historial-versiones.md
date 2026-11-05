@@ -6,10 +6,12 @@ El detalle completo está en el [`CHANGELOG.md`](https://github.com/seguidodobla
 
 Primera versión (0.1.0), todavía sin lanzar:
 
-- Búsqueda en InfoJobs, Indeed, LinkedIn y Tecnoempleo con Actors de Apify y en Michael Page leída directamente de su web, con las ofertas repetidas unificadas.
-- Perfiles y evaluación de criterios con reglas locales (✓, ✗, ?, encaje Alto, Medio o Bajo).
-- Panorama de requisitos y conclusiones calculadas.
-- Búsquedas guardadas, estado por oferta y base de datos local.
+- Búsqueda en InfoJobs, Indeed, LinkedIn y Tecnoempleo con Actors de Apify y en Michael Page leída directamente de su web, con las ofertas repetidas unificadas y las búsquedas incrementales («solo novedades»).
+- Perfiles con **habilidades de nivel propio** (ventana «Habilidades» con la escala de niveles) y evaluación con reglas locales sobre lo que pide cada oferta, con crédito parcial por nivel y por herramientas parecidas (✓, ◐, ✗, ?, encaje Alto, Medio o Bajo).
+- Radares de competencias por oferta (el general y los de tema, con minimapa y leyenda), estimación de compatibilidad ATS y asistente de CV con tu propia IA.
+- Seguimiento por oferta (fase, próximos pasos, histórico, recordatorio y notas) y texto de la oferta formateado.
+- Panorama (con «Qué te falta más veces», «Tus puntos fuertes» y barras), **Mercado** (con plan de estudio) y **Mapa** de OpenStreetMap con el color del encaje.
+- Búsquedas guardadas, estado por oferta y base de datos local, con migración automática de perfiles.
 - Exportación a informe HTML y a CSV.
 - Control del gasto en Apify y token en el llavero del sistema.
 - Español e inglés con selector de idioma, tema Sistema/Claro/Oscuro, paquete `.deb`, CI y CD.

@@ -19,7 +19,8 @@ cuenta propia, solo tu token de Apify, y tu perfil no sale del equipo.
 - **Cuatro fuentes, una búsqueda**, con control del gasto en Apify (estimación, confirmación y tope).
 - **Criterios con honestidad**: lo que no se puede comprobar queda como «?» y no cuenta en tu contra.
 - **Varios perfiles**, búsquedas guardadas y estado por oferta (favorita, postulada, descartada).
-- **Panorama** de requisitos y **exportación** a HTML y CSV.
+- **Habilidades con nivel**, **radares** por oferta, estimación **ATS**, **seguimiento** y asistente de **CV** con tu propia IA.
+- **Panorama**, **Mercado** (plan de estudio) y **Mapa** de ofertas por color de encaje; **exportación** a HTML y CSV.
 - **Español e inglés** con selector de idioma, y tema claro/oscuro desde Preferencias.
 
 ---

@@ -19,7 +19,8 @@ server or account of its own, just your Apify token, and your profile never leav
 - **Four sources, one search**, with spending control on Apify (estimate, confirmation and cap).
 - **Honest criteria**: what can't be checked stays "?" and doesn't count against you.
 - **Several profiles**, saved searches and per-offer state (favourite, applied, discarded).
-- **Overview** of requirements and **export** to HTML and CSV.
+- **Skills with a level**, per-offer **radars**, **ATS** estimate, **follow-up** and a **CV** assistant with your own AI.
+- **Overview**, **Market** (study plan) and a **Map** of offers by fit colour; **export** to HTML and CSV.
 - **Spanish and English** with a language selector, and a light/dark theme from Preferences.
 
 ---

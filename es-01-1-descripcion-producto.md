@@ -20,7 +20,12 @@ si encaja. Grepleo lanza la búsqueda una sola vez, une las ofertas repetidas y 
 - **Honestidad con lo que falta**: una ficha resumida no trae la descripción completa; lo que no se puede
   comprobar queda como «?» y no cuenta en tu contra.
 - **Varios perfiles** y **búsquedas guardadas**; marcas cada oferta como favorita, postulada o descartada.
-- **Panorama**: qué requisitos se repiten en la muestra y conclusiones calculadas contando.
+- **Tus habilidades con nivel**: cada habilidad con un nivel de 0 a 10 que pones en una ventana con la escala de niveles a la vista, agrupadas en radares por temas.
+- **Radares y ATS**: en cada oferta, tus radares frente a lo que pide (con porcentaje de solape y leyenda), y una estimación explicada de si tu CV pasaría el filtro ATS.
+- **Seguimiento y CV**: fase del proceso, próximos pasos, histórico, recordatorio y notas por oferta, y un asistente que adapta tu CV a la oferta con tu propia IA.
+- **Panorama**: qué requisitos se repiten en la muestra, qué te falta más veces, tus puntos fuertes y conclusiones con barras.
+- **Mercado**: tus radares frente a lo que piden, de media, las ofertas que ves (también solo las de encaje alto, medio o bajo, para un plan de estudio).
+- **Mapa**: las ofertas como puntos sobre un mapa de OpenStreetMap, claro u oscuro, con el color de su encaje.
 - **Exportación** a informe HTML autocontenido o a tabla CSV.
 - **Control del gasto** en Apify: estimación antes de buscar, confirmación si es alta y tope por búsqueda.
 
