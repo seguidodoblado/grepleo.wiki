@@ -13,7 +13,7 @@
 | The fit doesn't reflect an offer that does match | The evaluation works on words. Add synonyms with `|` to the requirement (`CRM|Salesforce`). |
 | The overview is empty | There are no offers with a full description in the sample; include Indeed or LinkedIn. |
 | The Map tab tells you to install a package | `gir1.2-shumate-1.0` is missing: `sudo apt install gir1.2-shumate-1.0` and restart Grepleo. |
-| The map looks grey or has no images | No connection, or CARTO does not answer: the points stay in place and the images arrive when the network is back. |
+| The map looks grey or has no images | No connection, or OpenStreetMap does not answer: the points stay in place and the images arrive when the network is back. |
 | Points are missing and it says “could not keep looking” | Nominatim did not answer or limited the requests: what was found is stored; open the tab again later and it continues. |
 | It opens in English or Spanish unexpectedly | **Preferences → Language**, then restart (done automatically on accept). |
 | It does not open, or the window closes and the application keeps running | A stuck process may remain and keep the single instance: launching the application again only notifies that process and no window appears. Close it with `pkill -f '^grepleo -m grepleo'` and open it again. Before that, if you can, ask it to dump what it is doing with `pkill -USR1 -f '^grepleo -m grepleo'`: it is written to the log. |

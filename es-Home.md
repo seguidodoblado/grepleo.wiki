@@ -52,7 +52,7 @@ cuenta propia, solo tu token de Apify, y tu perfil no sale del equipo.
 Las ofertas se obtienen con **Actors de la comunidad** de Apify que acceden a InfoJobs, Indeed, LinkedIn y Tecnoempleo. Esos
 sitios restringen el acceso automatizado en sus condiciones de uso; el uso es personal y responsabilidad de quien
 lo lanza, y los Actors pueden dejar de funcionar sin aviso. **Michael Page** se lee directamente de su web pública desde tu
-equipo, sin Apify ni coste. La pestaña **Mapa** pide las imágenes a **CARTO** y busca cada ubicación distinta, una vez, en **Nominatim** (OpenStreetMap); ver la política de privacidad.
+equipo, sin Apify ni coste. La pestaña **Mapa** pide las imágenes y busca cada ubicación distinta, una vez, en **OpenStreetMap** (Nominatim); ver la política de privacidad.
 
 ---
 

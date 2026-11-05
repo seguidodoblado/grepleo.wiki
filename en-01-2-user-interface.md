@@ -50,7 +50,7 @@ Your radars (the general one and the topic ones) against what **the offers you s
 
 ## Map
 
-The offers you see in the list, as **points on a map**, light or dark according to the theme. Each point is a location and takes the **colour of the best fit** of its offers (green, orange, red or grey if there is no data); if there are several, it shows how many. Clicking a point shows the list of its offers (best fit first) and choosing one takes you back to “Offers” with it selected. At the top, how many offers are on the map, how many have no location (remote or no data) and the progress of the location lookup. It needs the `gir1.2-shumate-1.0` package; without it, the tab says what to install.
+The offers you see in the list, as **points on an OpenStreetMap map**, light or dark according to the theme (in the dark one the images are inverted and the points keep their colour). Each point is a location and takes the **colour of the best fit** of its offers (green, orange, red or grey if there is no data); if there are several, it shows how many. Clicking a point shows the list of its offers (best fit first) and choosing one takes you back to “Offers” with it selected. At the top, how many offers are on the map, how many have no location (remote or no data) and the progress of the location lookup. It needs the `gir1.2-shumate-1.0` package; without it, the tab says what to install.
 
 ## Profile editor
 Name, who you are, years of experience, studies (Not specified, Vocational, Degree, Master), languages with level

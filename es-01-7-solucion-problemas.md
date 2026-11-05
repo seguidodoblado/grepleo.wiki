@@ -13,7 +13,7 @@
 | El encaje no refleja una oferta que sí encaja | La evaluación es por palabras. Añade sinónimos con `|` al requisito (`CRM|Salesforce`). |
 | El panorama sale vacío | No hay ofertas con descripción completa en la muestra; incluye Indeed o LinkedIn. |
 | La pestaña Mapa dice que instales un paquete | Falta `gir1.2-shumate-1.0`: `sudo apt install gir1.2-shumate-1.0` y reinicia Grepleo. |
-| El mapa se ve gris o sin imágenes | Sin conexión, o CARTO no responde: los puntos siguen en su sitio y las imágenes llegan al volver la red. |
+| El mapa se ve gris o sin imágenes | Sin conexión, o OpenStreetMap no responde: los puntos siguen en su sitio y las imágenes llegan al volver la red. |
 | Faltan puntos en el mapa y pone «no se pudo seguir buscando» | Nominatim no respondió o limitó las peticiones: lo ya encontrado queda guardado; abre la pestaña de nuevo más tarde y continúa. |
 | Abre en inglés o en español sin querer | **Preferencias → Idioma**, y reinicia (se hace solo al aceptar). |
 | No se abre, o la ventana se cierra y la aplicación sigue en marcha | Puede quedar un proceso colgado que mantiene la instancia única: al lanzar la aplicación de nuevo solo se avisa a ese proceso y no aparece ninguna ventana. Ciérralo con `pkill -f '^grepleo -m grepleo'` y vuelve a abrirla. Antes, si puedes, pídele que vuelque lo que hace con `pkill -USR1 -f '^grepleo -m grepleo'`: queda en el registro. |
