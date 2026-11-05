@@ -173,7 +173,8 @@ Los deslizadores del perfil sustituyen tu lado. Todo esto es **Criterio**.
 
 | Qué | Valor | Constante |
 |---|---|---|
-| Hueco «nivel bajo»: un eje de radar con nivel menor de | **7** (lo que pide un deseable) | `LOW_LEVEL` |
+| Hueco: una oferta que lo pide y el crédito del encaje no llega a «cubierto del todo» | la misma cuenta del encaje (0,8; ver el apartado 2), sin umbral propio | `FULL_CREDIT` |
+| Punto fuerte: un eje de radar con nivel de | **7** o más | `LOW_LEVEL` (`gaps.py`) |
 | Filas de «Qué te falta más veces» | 12 | `limit` de `find_gaps` |
 | Filas de «Tus puntos fuertes» | 8 | `limit` de `find_strengths` |
 | Orden de ambos | 1º las ofertas de encaje alto o medio que lo piden, 2º las que lo piden como requisito, 3º el total | — |

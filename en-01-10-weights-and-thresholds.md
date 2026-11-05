@@ -172,7 +172,8 @@ The profile's sliders replace your side. All of this is **Judgement**.
 
 | What | Value | Constant |
 |---|---|---|
-| “Low level” gap: a radar axis with a level below | **7** (what a nice-to-have asks) | `LOW_LEVEL` |
+| Gap: an offer that asks for it and the fit's credit does not reach “fully covered” | the same calculation as the fit (0.8; see section 2), no threshold of its own | `FULL_CREDIT` |
+| Strength: a radar axis at level | **7** or more | `LOW_LEVEL` (`gaps.py`) |
 | Rows of “What you lack most often” | 12 | `limit` of `find_gaps` |
 | Rows of “Your strengths” | 8 | `limit` of `find_strengths` |
 | Order of both | 1st the high or medium fit offers that ask for it, 2nd the ones that ask for it as a requirement, 3rd the total | — |

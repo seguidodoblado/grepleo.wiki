@@ -13,7 +13,7 @@
 | **✓ / ◐ / ✗ / ?** | Cumple / cubierto en parte / no cumple / no se puede saber. |
 | **Encaje** | Resumen de la evaluación: Alto, Medio, Bajo o Sin datos. |
 | **Ficha resumida** | Oferta sin descripción completa; no cuenta en contra. |
-| **Hueco** | Algo que piden tus ofertas y no cubres: no está en tu perfil o está en un radar con nivel menor de 7. |
+| **Hueco** | Algo que piden tus ofertas y no cubres del todo según la cuenta del encaje: no lo tienes, tu nivel es menor o solo tienes algo parecido. |
 | **Panorama** | Recuento de requisitos y conclusiones sobre la muestra con descripción completa. |
 | **Tope de gasto** | Máximo en dólares por búsqueda, repartido entre las fuentes. |
 | **Llavero** | Servicio del sistema (GNOME Keyring, KWallet) donde se guardan secretos. |

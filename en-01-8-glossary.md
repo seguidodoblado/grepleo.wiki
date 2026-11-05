@@ -13,7 +13,7 @@
 | **✓ / ◐ / ✗ / ?** | Met / partly covered / not met / can't be known. |
 | **Fit** | Summary of the evaluation: High, Medium, Low or No data. |
 | **Summary card** | An offer without a full description; it doesn't count against you. |
-| **Gap** | Something your offers ask for and you do not cover: it is not in your profile or it is in a radar with a level below 7. |
+| **Gap** | Something your offers ask for and you do not fully cover by the fit's calculation: you do not have it, your level is lower or you only have something similar. |
 | **Overview** | Requirement counts and conclusions over the sample with a full description. |
 | **Spending cap** | Maximum in dollars per search, split across the sources. |
 | **Keyring** | System service (GNOME Keyring, KWallet) where secrets are stored. |
