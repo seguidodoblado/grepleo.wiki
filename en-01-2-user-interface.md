@@ -16,7 +16,7 @@ From top to bottom:
 ## Offers
 
 - **Table** on the left, with company and position, location and work mode, salary, **fit** (High/Medium/Low/No
-  data, with the weighted score that sorts the table, for example “62 %”; hovering shows the count of criteria, for example `4/6`), state and the source's icon (its name shows on hover). The
+  data, with the weighted score that sorts the table, for example “62 %”; hovering shows the count of criteria, for example `4/6`), state and the source's icon (its name shows on hover). Scrollbars are wide and always visible. The
   whole row takes the fit's colour (green, orange or red) and it sorts by any column; by default, from best to
   worst fit.
 - **Filters**: free text (company, position or requirement), fit, **ATS** (likely, possible or unlikely), **work mode** (all, remote, hybrid, on-site or not stated), type and state (candidates, all, favourites, applied,

@@ -16,7 +16,7 @@ De arriba abajo:
 
 - **Tabla** a la izquierda, con empresa y puesto, ubicación y modalidad, salario, **encaje** (Alto/Medio/Bajo/Sin
   datos, con la puntuación ponderada que ordena la tabla, por ejemplo «62 %»; al pasar el ratón sale el recuento de criterios, por ejemplo `4/6`), estado y el icono de la fuente (su nombre sale al pasar el
-  ratón). Toda la fila lleva el color del encaje (verde, naranja o rojo) y se ordena por cualquier columna; por
+  ratón). Las barras de desplazamiento son anchas y siempre visibles. Toda la fila lleva el color del encaje (verde, naranja o rojo) y se ordena por cualquier columna; por
   defecto, de mejor a peor encaje.
 - **Filtros**: texto libre (empresa, puesto o requisito), encaje, **ATS** (probable, posible o poco probable), **modalidad** (todas, remoto, híbrido, presencial o sin indicar), tipo y estado (candidatas, todas, favoritas,
   postuladas, descartadas, con notas o recordatorio). El contador muestra «X de Y ofertas».
