@@ -51,7 +51,7 @@ server or account of its own, just your Apify token, and your profile never leav
 
 Offers are fetched with **community Actors** from Apify that access InfoJobs, Indeed, LinkedIn and Tecnoempleo. Those sites
 restrict automated access in their terms of use; use is personal and the responsibility of whoever runs it, and
-the Actors may stop working without notice. **Michael Page** is read directly from its public website on your computer, without Apify or any cost.
+the Actors may stop working without notice. **Michael Page** is read directly from its public website on your computer, without Apify or any cost. The **Map** tab requests the images from **CARTO** and looks up each distinct location, once, in **Nominatim** (OpenStreetMap); see the privacy policy.
 
 ---
 

@@ -10,6 +10,7 @@ grepleo/
 │   ├── textutil.py          # Normalisation, term matching, years, studies, languages and work mode
 │   ├── profiles.py          # Profile, terms with synonyms and offer types
 │   ├── matching.py          # evaluate(): ✓/✗/? criteria and fit
+│   ├── geocode.py           # From an offer's written location to a point (Nominatim, cached) (no GTK)
 │   ├── market.py            # The market map: radars against the offers' average demand (no GTK)
 │   ├── panorama.py          # Most requested requirements and conclusions
 │   ├── skills.py            # Your skills with a level and how much they cover of what an offer asks (no GTK)
@@ -39,6 +40,7 @@ grepleo/
 │       ├── assistant_window.py # Embedded terminal with your AI CLI and CV saving
 │       ├── radar_view.py    # A radar widget (Cairo)
 │       ├── radar_minimap.py # The minimap: one thumbnail per radar with its overlap
+│       ├── map_page.py      # The Map tab (libshumate)
 │       ├── market_page.py   # The Market tab
 │       ├── radar_panel.py   # The Radar tab: one radar per topic and the overall overlap
 │       ├── radar_legend.py  # Each radar's side legend and the ATS box

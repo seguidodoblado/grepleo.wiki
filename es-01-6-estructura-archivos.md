@@ -10,6 +10,7 @@ grepleo/
 │   ├── textutil.py          # Normalización, búsqueda de términos, años, estudios, idiomas y modalidad
 │   ├── profiles.py          # Perfil, términos con sinónimos y tipos de oferta
 │   ├── matching.py          # evaluate(): criterios ✓/✗/? y encaje
+│   ├── geocode.py           # De la ubicación escrita de una oferta a un punto (Nominatim, con caché) (sin GTK)
 │   ├── market.py            # El mapa del mercado: los radares frente a la demanda media de las ofertas (sin GTK)
 │   ├── panorama.py          # Requisitos más pedidos y conclusiones
 │   ├── skills.py            # Tus habilidades con nivel y cuánto cubren lo que pide una oferta (sin GTK)
@@ -39,6 +40,7 @@ grepleo/
 │       ├── assistant_window.py # Terminal embebido con tu CLI de IA y guardado del CV
 │       ├── radar_view.py    # El widget de un radar (Cairo)
 │       ├── radar_minimap.py # El minimapa: una miniatura por radar con su solape
+│       ├── map_page.py      # La pestaña Mapa (libshumate)
 │       ├── market_page.py   # La pestaña Mercado
 │       ├── radar_panel.py   # La pestaña Radar: un radar por tema y el solape global
 │       ├── radar_legend.py  # La leyenda lateral de cada radar y el cuadro ATS

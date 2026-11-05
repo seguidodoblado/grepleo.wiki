@@ -10,7 +10,7 @@ De arriba abajo:
    **Guardar** y borrar). La entrada «(Búsqueda nueva)» limpia el formulario y la última búsqueda se recupera al abrir.
 3. **Formulario de búsqueda**: *Puesto o palabras clave*, ubicación, fecha de publicación (cualquiera, últimas 24
    horas, última semana, último mes), **Solo remoto**, ofertas por fuente, las casillas de las fuentes (cada una con su icono) y el botón **Buscar**. Debajo se muestra el **coste estimado** en Apify.
-4. **Pestañas «Ofertas», «Panorama» y «Mercado»**.
+4. **Pestañas «Ofertas», «Panorama», «Mercado» y «Mapa»**.
 
 ## Ofertas
 
@@ -51,6 +51,10 @@ cuántas publican salario. Entre las barras y las conclusiones, dos cuadros calc
 ## Mercado
 
 Tus radares (el general y los de tema) frente a lo que piden, **de media, las ofertas que ves** (o solo las de encaje alto o medio, o solo las de **encaje bajo**, con el selector de arriba: lo que te falta para llegar a esas ofertas es tu plan de estudio). Arriba, cuánto de lo que piden cubres; después, el minimapa de miniaturas y una tarjeta por radar con su leyenda. La demanda de cada eje es la media **entre las ofertas que lo piden**, y la nota del eje dice en qué porcentaje de ofertas aparece. Ese porcentaje es también el peso del eje en el solape: lo que piden pocas ofertas pesa poco. Se calcula en segundo plano al abrir la pestaña; los filtros se cambian en «Ofertas».
+
+## Mapa
+
+Las ofertas que ves en la lista, como **puntos sobre un mapa** claro u oscuro según el tema. Cada punto es una ubicación y toma el **color del mejor encaje** de sus ofertas (verde, naranja, rojo o gris si no hay datos); si hay varias, muestra cuántas. Al pulsar un punto sale la lista de sus ofertas (la de mejor encaje primero) y al elegir una vuelves a «Ofertas» con ella seleccionada. Arriba, cuántas ofertas están en el mapa, cuántas no tienen ubicación (remoto o sin dato) y el avance de la búsqueda de ubicaciones. Necesita el paquete `gir1.2-shumate-1.0`; sin él, la pestaña dice qué instalar.
 
 ## Editor de perfil
 

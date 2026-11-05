@@ -56,6 +56,10 @@ pedido, lo que conoces y ninguna oferta cita, lo que dominas y pocas ofertas cit
 
 La pestaña **Mercado** muestra tus radares frente a lo que piden, de media, las ofertas que ves en la lista (cambia los filtros en «Ofertas» y vuelve a abrirla). Con el selector puedes quedarte solo con las de encaje alto o medio, o solo con las de **encaje bajo**: los radares y su leyenda «Lo que más te falta» muestran entonces todo lo que habría que aprender para llegar a las ofertas a las que hoy no llegas (tu plan de estudio). Sirve para ver en qué temas te quedas corto en conjunto y qué radares te aportan: uno cuyo polígono es casi un punto casi no aparece en las ofertas.
 
+## Mapa
+
+La pestaña **Mapa** pone en un mapa las ofertas de la lista (cambia los filtros en «Ofertas» y vuelve a abrirla). La primera vez que se ven ubicaciones nuevas, se buscan en segundo plano en Nominatim (una por segundo, así que con muchas ubicaciones distintas tarda unos minutos, y la siguiente vez ya están guardadas). Los puntos van apareciendo a medida que se encuentran. El color es el del mejor encaje del punto y el número, cuántas ofertas hay allí.
+
 ## Exportar
 
 **Exportar → Informe HTML…** genera un fichero único que se abre en cualquier navegador y se puede enviar; **Tabla

@@ -11,7 +11,7 @@ From top to bottom:
 3. **Search form**: *Position or keywords*, location, publication date (any, last 24 hours, last week, last month),
    **Remote only**, offers per source, the source checkboxes (each with its icon) and the **Search** button.
    The **estimated cost** on Apify is shown below.
-4. **"Offers", "Overview" and "Market" tabs.**
+4. **"Offers", "Overview", "Market" and "Map" tabs.**
 
 ## Offers
 
@@ -47,6 +47,10 @@ how many publish a salary. Between the bars and the conclusions, two cards compu
 ## Market
 
 Your radars (the general one and the topic ones) against what **the offers you see ask for on average** (or only the high or medium fit ones, or only the **low fit** ones, with the selector at the top: what you lack to reach those offers is your study plan). At the top, how much of what they ask for you cover; then the thumbnail minimap and one card per radar with its legend. Each axis' demand is the average **among the offers that ask for it**, and the axis note says in what percentage of offers it appears. That percentage is also the axis' weight in the overlap: what few offers ask for weighs little. It is computed in the background when the tab is opened; filters are changed in “Offers”.
+
+## Map
+
+The offers you see in the list, as **points on a map**, light or dark according to the theme. Each point is a location and takes the **colour of the best fit** of its offers (green, orange, red or grey if there is no data); if there are several, it shows how many. Clicking a point shows the list of its offers (best fit first) and choosing one takes you back to “Offers” with it selected. At the top, how many offers are on the map, how many have no location (remote or no data) and the progress of the location lookup. It needs the `gir1.2-shumate-1.0` package; without it, the tab says what to install.
 
 ## Profile editor
 Name, who you are, years of experience, studies (Not specified, Vocational, Degree, Master), languages with level
