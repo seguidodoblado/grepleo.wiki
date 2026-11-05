@@ -12,6 +12,8 @@ grepleo/
 │   ├── matching.py          # evaluate(): criterios ✓/✗/? y encaje
 │   ├── market.py            # El mapa del mercado: los radares frente a la demanda media de las ofertas (sin GTK)
 │   ├── panorama.py          # Requisitos más pedidos y conclusiones
+│   ├── skills.py            # Tus habilidades con nivel y cuánto cubren lo que pide una oferta (sin GTK)
+│   ├── skills_edit.py       # Los grupos de la ventana «Habilidades» y la escala de niveles (sin GTK)
 │   ├── similar.py           # Herramientas parecidas y términos genéricos para el crédito parcial (sin GTK)
 │   ├── gaps.py              # Qué te falta más veces y tus puntos fuertes frente a las ofertas (sin GTK)
 │   ├── logsetup.py          # Registro de errores y volcado de hilos con SIGUSR1 (sin GTK)
@@ -40,7 +42,7 @@ grepleo/
 │       ├── market_page.py   # La pestaña Mercado
 │       ├── radar_panel.py   # La pestaña Radar: un radar por tema y el solape global
 │       ├── radar_legend.py  # La leyenda lateral de cada radar y el cuadro ATS
-│       ├── radar_editor.py  # El editor de los radares por temas del perfil
+│       ├── skills_window.py # La ventana «Habilidades»: grupos, deslizadores y escala de niveles
 │       ├── notes_panel.py   # Notas de la oferta, con guardado diferido
 │       ├── tracking_panel.py # Fase, próximos pasos, recordatorio e histórico de la oferta
 │       ├── date_picker.py   # Selector de fecha con calendario y atajos

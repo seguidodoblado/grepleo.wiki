@@ -50,8 +50,8 @@ The score is `Σ (weight × credit) / Σ weight`, over the criteria that can be 
 | Case | Credit | Constant | Origin |
 |---|---|---|---|
 | You have the skill | `min(your level, asked) / asked`; **from 0.8 it counts as fully covered (1)** | `FULL_CREDIT` = 0.8 | Judgement |
-| Your level for a skill in “What you master” | your **general technical level** from the general radar (10 if untouched) | `profile.radar["technical"]` | Judgement |
-| Your level for one in “What you know” | **70 %** of your general technical level | `SECONDARY` = 0.7 | Judgement |
+| Your level for a skill in your lists | its **own level** (0 to 10), which you set in the “Skills” window; with none, 10 if you mastered it and 7 if you knew it | `Profile.skill_levels` | Judgement |
+| A soft skill asked | `min(your level, 7) / 7`; from 0.8 (level 6) fully covered | `SOFT_DEMAND` = 7 | Judgement |
 | Your level for an element of a topic radar | that axis' level (it overrides the above) | — | Judgement |
 | You have the platform or base of what is asked (AWS for EC2, Git for GitHub…) | the base's credit × **0.9** | `PARENT_FACTOR` = 0.9 | Judgement |
 | You have something similar (another cloud, another CI/CD…) | the similar one's credit × **0.6** | `SIMILAR_FACTOR` = 0.6 | Judgement |
@@ -121,15 +121,15 @@ Origin of the 60/15/25 split: Judgement. If a part cannot be measured, the rest 
 
 ### General radar: what each side of each axis measures (all 0 to 10)
 
-| Axis | What the offer asks for | Your side (if you do not touch the slider) |
+| Axis | What the offer asks for | Your side |
 |---|---|---|
-| Technical | how many technologies it cites (**capped at 10**) | how many hard skills you have in the profile (capped at 10) |
-| Soft | **2 ×** the soft skills it cites (capped at 10) | **2 ×** your soft skills (capped at 10) |
+| Technical | how many technologies it cites (**capped at 10**) | what you cover of them (with the fit's credit), at the height of what it asks |
+| Soft | **2 ×** the soft skills it cites (capped at 10) | what you cover of them, at the height of what it asks |
 | Experience | the years it asks for (capped at 10) | your years |
 | Languages | the highest level it asks for × 10/6 (a language with no level counts as B1) | your best level × 10/6 |
 | Studies | vocational 1, degree 2, master 3, × 10/3 (0 if the full offer asks for none) | your level × 10/3 |
 
-The profile's sliders replace your side. All of this is **Judgement**.
+There are no sliders any more: your side comes from your skills and the profile data. All of this is **Judgement**.
 
 ### Topic radars
 

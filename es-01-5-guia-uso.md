@@ -8,8 +8,7 @@
 
 ## Crear un perfil
 
-- **Habilidades técnicas**, con **Lo que dominas** (un elemento por línea; los sinónimos se separan con `|`: `Power BI|powerbi|PBI`) y **Lo que conoces** (secundario). Son lo que *tú tienes*: el encaje compara esto con lo que pide cada oferta. Si algo está en un radar, manda el nivel del radar.
-- **Habilidades blandas** (liderazgo, trabajo en equipo, comunicación…), igual. En el panel de la oferta salen en su propio grupo.
+- **Habilidades y niveles**: el botón «Editar habilidades y niveles…» abre una ventana (que se puede maximizar) donde cada habilidad tiene su **nombre**, sus **sinónimos** (separados por comas) y un **deslizador de 0 a 10**. A la derecha, la **escala de niveles** siempre a la vista, que resalta la franja del que mueves: la pregunta clave es «¿me presentaría a una oferta que lo pide como requisito y lo defendería en la entrevista?» (7 cubre del todo lo que se pide como «se valora», 8 cubre un requisito). A la izquierda, los **grupos**: los radares por temas (Cloud, Lenguajes…, de 3 a 8 habilidades), «Otras habilidades» y las blandas; puedes añadir radares, proponer radares desde lo que ya tienes, quitar uno, subir o bajar un punto todas las del grupo y añadir habilidades del catálogo de tecnologías habituales. Avisa si una habilidad está en dos grupos.
 - **Prefiero que no aparezcan**: lo que restaría (por ejemplo `guardias`).
 - **Años de experiencia**, **estudios** (Sin indicar, FP, Grado, Máster) e **idiomas** con nivel A1–C2
   (`Inglés C1, Francés B1`).

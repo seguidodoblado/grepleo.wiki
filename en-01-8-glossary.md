@@ -6,7 +6,7 @@
 | **Apify** | The platform where Actors run; pay per use, with $5 per month on the free plan. |
 | **Token** | Your personal Apify key. Grepleo stores it in the system keyring. |
 | **Profile** | Your criteria: requirements, experience, studies, languages, salary, work mode and location. |
-| **What you master / what you know** | Your main skills (at your general technical level, 10 if untouched) and secondary ones (70 % of it); the fit compares them with what each offer asks for. |
+| **A skill's level** | Your 0 to 10 mark in a skill, which you set in the “Skills” window with the scale in view; the fit compares it with what each offer asks for. From 7 it counts as “what you master”. |
 | **Partly covered (◐)** | What the offer asks for and you cover halfway: your level is lower, or you have something similar (another cloud, another CI/CD…). |
 | **Synonyms** | Other ways to name a requirement, separated by `\|` (`Power BI\|PBI`). |
 | **Offer type** | Your own label (for example "Data PO") assigned by keywords. |

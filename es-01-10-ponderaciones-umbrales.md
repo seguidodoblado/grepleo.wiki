@@ -51,8 +51,8 @@ La puntuación es `Σ (peso × crédito) / Σ peso`, sobre los criterios que se 
 | Caso | Crédito | Constante | Origen |
 |---|---|---|---|
 | Tienes la habilidad | `mín(tu nivel, lo que pide) / lo que pide`; **desde 0,8 se da por cubierto del todo (1)** | `FULL_CREDIT` = 0,8 | Criterio |
-| Tu nivel de una habilidad de «Lo que dominas» | tu **nivel técnico general** del radar general (10 si no lo has tocado) | `profile.radar["technical"]` | Criterio |
-| Tu nivel de una de «Lo que conoces» | el **70 %** de tu nivel técnico general | `SECONDARY` = 0,7 | Criterio |
+| Tu nivel de una habilidad de tus listas | su **propio nivel** (0 a 10), que pones en la ventana «Habilidades»; sin nivel, 10 si la dominabas y 7 si la conocías | `Profile.skill_levels` | Criterio |
+| Una habilidad blanda pedida | `mín(tu nivel, 7) / 7`; desde 0,8 (nivel 6) cubierta del todo | `SOFT_DEMAND` = 7 | Criterio |
 | Tu nivel de un elemento de un radar por tema | el nivel de ese eje (manda sobre lo anterior) | — | Criterio |
 | Tienes la plataforma o la base de lo que piden (AWS para EC2, Git para GitHub…) | el crédito de la base × **0,9** | `PARENT_FACTOR` = 0,9 | Criterio |
 | Tienes algo parecido (otra nube, otro CI/CD…) | el crédito de lo parecido × **0,6** | `SIMILAR_FACTOR` = 0,6 | Criterio |
@@ -122,15 +122,15 @@ Origen del reparto 60/15/25: Criterio. Si una parte no se puede medir, el resto 
 
 ### Radar general: qué mide cada lado de cada eje (todos de 0 a 10)
 
-| Eje | Lo que pide la oferta | Tu lado (si no tocas el deslizador) |
+| Eje | Lo que pide la oferta | Tu lado |
 |---|---|---|
-| Técnicas | cuántas tecnologías cita (**tope 10**) | cuántas habilidades técnicas tienes en el perfil (tope 10) |
-| Blandas | **2 ×** las habilidades blandas que cita (tope 10) | **2 ×** tus habilidades blandas (tope 10) |
+| Técnicas | cuántas tecnologías cita (**tope 10**) | lo que cubres de ellas (con el crédito del encaje), a la altura de lo que pide |
+| Blandas | **2 ×** las habilidades blandas que cita (tope 10) | lo que cubres de ellas, a la altura de lo que pide |
 | Experiencia | los años que pide (tope 10) | tus años |
 | Idiomas | el nivel más alto que pide × 10/6 (un idioma sin nivel cuenta como B1) | tu mejor nivel × 10/6 |
 | Estudios | FP 1, grado 2, máster 3, × 10/3 (0 si la oferta completa no pide estudios) | tu nivel × 10/3 |
 
-Los deslizadores del perfil sustituyen tu lado. Todo esto es **Criterio**.
+Ya no hay deslizadores: tu lado sale de tus habilidades y de los datos del perfil. Todo esto es **Criterio**.
 
 ### Radares por tema
 

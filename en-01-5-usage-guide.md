@@ -8,8 +8,7 @@
 
 ## Creating a profile
 
-- **Hard skills**, with **What you master** (one item per line; synonyms are separated with `|`: `Power BI|powerbi|PBI`) and **What you know** (secondary). They are what *you have*: the fit compares them with what each offer asks for. If something is in a radar, the radar level rules.
-- **Soft skills** (leadership, teamwork, communication…), the same. They appear in their own group in the offer panel.
+- **Skills and levels**: the “Edit skills and levels…” button opens a window (which can be maximized) where each skill has its **name**, its **synonyms** (separated by commas) and a **slider from 0 to 10**. On the right, the **level scale** always in view, highlighting the band of the one you move: the key question is “would I apply to an offer that asks for it as a requirement and defend it in the interview?” (7 fully covers what is asked as “nice to have”, 8 covers a requirement). On the left, the **groups**: the topic radars (Cloud, Languages…, 3 to 8 skills), “Other skills” and the soft ones; you can add radars, propose radars from what you already have, remove one, raise or lower all the group's by a point and add skills from the catalogue of usual technologies. It warns if a skill is in two groups.
 - **I'd rather not find**: what subtracts (for example `on-call`).
 - **Years of experience**, **studies** (Not specified, Vocational, Degree, Master) and **languages** with level A1–C2
   (`English C1, French B1`).
