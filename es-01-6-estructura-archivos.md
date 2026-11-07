@@ -53,6 +53,7 @@ grepleo/
 │       ├── profile_dialog.py, preferences.py, common.py, theming.py
 ├── tests/                   # conftest y una prueba por módulo
 ├── po/                      # grepleo.pot, en.po, README.md
+├── docs/                    # screenshot.png (captura del README)
 ├── debian/                  # changelog, control, copyright, postinst, rules, lanzador, .desktop y manuales
 ├── build-deb.sh, i18n-extract.sh, i18n-compile.sh
 ├── .github/workflows/       # ci.yml y cd.yml
