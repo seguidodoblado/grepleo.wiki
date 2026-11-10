@@ -58,8 +58,8 @@ grepleo/
 ├── build-deb.sh, i18n-extract.sh, i18n-compile.sh
 ├── .github/workflows/       # ci.yml and cd.yml
 ├── grepleo.svg, pyproject.toml
-├── README.md, README.en.md, CHANGELOG.md, PRIVACY.md, PRIVACY.en.md
-└── COPYING, CONTRIBUTING, SECURITY and SUPPORT (.md and .en.md), CODE_OF_CONDUCT.md (bilingual)
+├── README.md, CHANGELOG.md, PRIVACY.md   # README and PRIVACY, with Spanish and English in the same file
+└── COPYING, CONTRIBUTING.md, SECURITY.md, SUPPORT.md, CODE_OF_CONDUCT.md   # the community files are bilingual too, in a single file
 ```
 
 Outside the repository, on your computer: `~/.config/grepleo/settings.json`, `~/.local/share/grepleo/grepleo.db` and
