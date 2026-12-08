@@ -4,7 +4,14 @@ El detalle completo está en el [`CHANGELOG.md`](https://github.com/seguidodobla
 
 ## Sin publicar
 
-Primera versión (0.1.0), todavía sin lanzar:
+- Pruebas automáticas de la interfaz, con su propio trabajo en el CI.
+- Cálculos repetidos (encaje, radares, huecos y ATS) guardados en memoria para ir más rápido.
+- El logotipo pasa a `src/grepleo/assets/`.
+- Documentos del repositorio en un único fichero con español e inglés, y nueva cláusula de licencia para las contribuciones.
+
+## 0.1.0 (2026-11-05)
+
+Primera versión:
 
 - Búsqueda en InfoJobs, Indeed, LinkedIn y Tecnoempleo con Actors de Apify y en Michael Page leída directamente de su web, con las ofertas repetidas unificadas y las búsquedas incrementales («solo novedades»).
 - Perfiles con **habilidades de nivel propio** (ventana «Habilidades» con la escala de niveles) y evaluación con reglas locales sobre lo que pide cada oferta, con crédito parcial por nivel y por herramientas parecidas (✓, ◐, ✗, ?, encaje Alto, Medio o Bajo).

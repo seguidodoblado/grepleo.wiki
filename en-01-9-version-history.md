@@ -4,7 +4,14 @@ The full detail is in the repository's [`CHANGELOG.md`](https://github.com/segui
 
 ## Unreleased
 
-First version (0.1.0), not yet released:
+- Automated interface tests, with their own CI job.
+- Repeated calculations (fit, radars, gaps and ATS) are now memoised to run faster.
+- The logo moves to `src/grepleo/assets/`.
+- Repository documents in a single file with Spanish and English, and a new licensing clause for contributions.
+
+## 0.1.0 (2026-11-05)
+
+First version:
 
 - Search on InfoJobs, Indeed, LinkedIn and Tecnoempleo with Apify Actors and on Michael Page read directly from its website, with repeated offers merged and incremental searches (“new offers only”).
 - Profiles with **skills that have their own level** (“Skills” window with the level scale) and evaluation with local rules over what each offer asks for, with partial credit for level and for similar tools (✓, ◐, ✗, ?, High, Medium or Low fit).

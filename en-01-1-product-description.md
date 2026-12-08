@@ -5,14 +5,14 @@
 
 ## The problem it solves
 
-Searching the same position on three portals gives long, repeated lists, and each offer has to be read in full to
+Searching the same position on several portals gives long, repeated lists, and each offer has to be read in full to
 know whether it fits. Grepleo runs the search once, merges the duplicates and tells you, for each offer, what you
 meet (✓), what you don't (✗) and what cannot be known (?).
 
 ## What it does
 
-- **One search, four sources**: position or keywords, location, publication date and remote only. Offers are
-  fetched with community *Actors* from [Apify](https://apify.com/), and offers repeated across portals are merged.
+- **One search, five sources**: position or keywords, location, publication date and remote only. InfoJobs, Indeed, LinkedIn and Tecnoempleo are queried
+  with community *Actors* from [Apify](https://apify.com/) and Michael Page directly on its website; offers repeated across portals are merged.
 - **Local rule-based evaluation** against your profile: what each offer asks for against what you master (with synonyms and credit for similar tools),
   experience, studies, languages with level, minimum salary, work mode, location and what you'd rather not find.
   Result: a **High, Medium, Low or No data** fit.

@@ -52,6 +52,17 @@ sh i18n-compile.sh && python -m pytest -q
 ./build-deb.sh && lintian --fail-on error ../grepleo_<version>_all.deb
 ```
 
+The interface tests (`tests/test_gui.py`) open the real window in an isolated process: no network, its own X server
+and D-Bus bus, and temporary folders. They also need these packages; if something is missing they are skipped (with
+`GREPLEO_REQUIRE_GUI=1`, as in CI, they fail):
+
+```bash
+sudo apt install xvfb xauth dbus-daemon
+```
+
+On Ubuntu 24.04, AppArmor restricts the unprivileged namespaces they use to cut off the network, and in that case they
+are skipped too.
+
 GitHub CI runs those checks and uploads the `.deb` as an artifact. When a `vX.Y.Z` tag is pushed, the CD workflow
 runs the CI on that commit and, only if it passes, checks that the tag matches `debian/changelog` and leaves the
 release as a draft with that same `.deb`, the notes and its SHA-256.

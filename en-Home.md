@@ -7,8 +7,8 @@ LinkedIn, Tecnoempleo and Michael Page and checks which criteria of your profile
 
 ## 🚀 Overview
 
-Grepleo runs a search (position or keywords, location, date) on the four sources at once through
-[Apify](https://apify.com/) Actors, merges repeated offers and evaluates each one against your profile with
+Grepleo runs a search (position or keywords, location, date) on five sources at once (four through
+[Apify](https://apify.com/) Actors, plus Michael Page from its website), merges repeated offers and evaluates each one against your profile with
 local rules: what you meet (✓), what you don't (✗) and what can't be known (?). It is a personal tool: there is no
 server or account of its own, just your Apify token, and your profile never leaves your computer.
 
@@ -16,7 +16,7 @@ server or account of its own, just your Apify token, and your profile never leav
 
 ## 🌟 Main features
 
-- **Four sources, one search**, with spending control on Apify (estimate, confirmation and cap).
+- **Five sources, one search**, with spending control on Apify (estimate, confirmation and cap).
 - **Honest criteria**: what can't be checked stays "?" and doesn't count against you.
 - **Several profiles**, saved searches and per-offer state (favourite, applied, discarded).
 - **Skills with a level**, per-offer **radars**, **ATS** estimate, **follow-up** and a **CV** assistant with your own AI.
@@ -83,4 +83,4 @@ See [Version history](en-01-9-version-history) or the full `CHANGELOG.md` in the
 
 ---
 
-**Last updated**: 2026-11-03
+**Last updated**: 2026-12-08

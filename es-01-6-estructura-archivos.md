@@ -29,6 +29,7 @@ grepleo/
 │   ├── storage.py           # SQLite: perfiles, búsquedas, ofertas y resultados
 │   ├── report.py            # Exportación a HTML y CSV
 │   ├── secrets.py           # Token de Apify en el llavero
+│   ├── assets/              # grepleo.svg, el logotipo
 │   ├── sources/
 │   │   ├── __init__.py      # SOURCES, plan_search() y run_search()
 │   │   ├── apify.py         # Cliente de Apify y sus errores
@@ -51,13 +52,17 @@ grepleo/
 │       ├── tracking_panel.py # Fase, próximos pasos, recordatorio e histórico de la oferta
 │       ├── date_picker.py   # Selector de fecha con calendario y atajos
 │       ├── profile_dialog.py, preferences.py, common.py, theming.py
-├── tests/                   # conftest y una prueba por módulo
+│       ├── __init__.py
+│       └── icons/           # Monogramas de las fuentes e iconos de los perfiles profesionales
+├── tests/                   # conftest y una prueba por módulo; test_gui.py lanza las de la interfaz
+│   └── gui/                 # Interfaz real: conftest.py, fakes.py y test_flows.py
 ├── po/                      # grepleo.pot, en.po, README.md
 ├── docs/                    # screenshot.png (captura del README)
 ├── debian/                  # changelog, control, copyright, postinst, rules, lanzador, .desktop y manuales
 ├── build-deb.sh, i18n-extract.sh, i18n-compile.sh
-├── .github/workflows/       # ci.yml y cd.yml
-├── grepleo.svg, pyproject.toml
+├── packaging/windows/       # PRUEBA-MSYS2.md: guía para probar la viabilidad en Windows (sin instalador)
+├── .github/                 # workflows/ (ci.yml y cd.yml) y PULL_REQUEST_TEMPLATE.md
+├── pyproject.toml
 ├── README.md, CHANGELOG.md, PRIVACY.md   # README y PRIVACY, con español e inglés en el mismo fichero
 └── COPYING, CONTRIBUTING.md, SECURITY.md, SUPPORT.md, CODE_OF_CONDUCT.md   # los de comunidad también son bilingües, en un solo fichero
 ```
