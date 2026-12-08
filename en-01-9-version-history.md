@@ -2,8 +2,9 @@
 
 The full detail is in the repository's [`CHANGELOG.md`](https://github.com/seguidodoblado/grepleo/blob/main/CHANGELOG.md) (in Spanish).
 
-## Unreleased
+## 0.1.1 (2026-12-08)
 
+- Fixed dead-key accents left floating in text fields with IBus and GTK 4.
 - Automated interface tests, with their own CI job.
 - Repeated calculations (fit, radars, gaps and ATS) are now memoised to run faster.
 - The logo moves to `src/grepleo/assets/`.

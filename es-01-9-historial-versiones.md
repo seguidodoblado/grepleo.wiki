@@ -2,8 +2,9 @@
 
 El detalle completo está en el [`CHANGELOG.md`](https://github.com/seguidodoblado/grepleo/blob/main/CHANGELOG.md) del repositorio.
 
-## Sin publicar
+## 0.1.1 (2026-12-08)
 
+- Corregidas las tildes que quedaban flotando en los campos de texto con IBus y GTK 4.
 - Pruebas automáticas de la interfaz, con su propio trabajo en el CI.
 - Cálculos repetidos (encaje, radares, huecos y ATS) guardados en memoria para ir más rápido.
 - El logotipo pasa a `src/grepleo/assets/`.

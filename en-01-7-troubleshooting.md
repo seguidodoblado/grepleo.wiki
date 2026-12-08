@@ -19,6 +19,8 @@
 | It does not open, or the window closes and the application keeps running | A stuck process may remain and keep the single instance: launching the application again only notifies that process and no window appears. Close it with `pkill -f '^grepleo -m grepleo'` and open it again. Before that, if you can, ask it to dump what it is doing with `pkill -USR1 -f '^grepleo -m grepleo'`: it is written to the log. |
 | The application closes abruptly | Look at the end of `~/.local/share/grepleo/grepleo.log`: a *Fatal Python error: Segmentation fault* with its trace says where it crashed. When reporting, attach those lines. |
 | A failure you cannot see | Errors are saved in `~/.local/share/grepleo/grepleo.log` (launched from the menu, its error output would go to `/dev/null`). When reporting a failure, attach the last lines. From a terminal (`grepleo`) errors appear in it. |
+| The accent stays floating and the letter is lost (IBus and GTK 4) | Fixed in 0.1.1: upgrade. |
+| I cannot type in Japanese, Chinese or Korean | If the session uses `GTK_IM_MODULE=ibus`, Grepleo uses GTK's built-in input method, so IBus engines do not work inside the application. Accents, ñ, Compose and layout switching do. |
 | Odd theme or icons | **Preferences → Theme** (System, Light, Dark). |
 
 To report a bug, open an [issue](https://github.com/seguidodoblado/grepleo/issues) with the version (**About

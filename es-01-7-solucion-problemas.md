@@ -19,6 +19,8 @@
 | No se abre, o la ventana se cierra y la aplicación sigue en marcha | Puede quedar un proceso colgado que mantiene la instancia única: al lanzar la aplicación de nuevo solo se avisa a ese proceso y no aparece ninguna ventana. Ciérralo con `pkill -f '^grepleo -m grepleo'` y vuelve a abrirla. Antes, si puedes, pídele que vuelque lo que hace con `pkill -USR1 -f '^grepleo -m grepleo'`: queda en el registro. |
 | La aplicación se cierra de golpe | Mira el final de `~/.local/share/grepleo/grepleo.log`: un *Fatal Python error: Segmentation fault* con su traza dice dónde se cayó. Al informar, adjunta esas líneas. |
 | Un fallo que no se ve | Los errores se guardan en `~/.local/share/grepleo/grepleo.log` (lanzada desde el menú, su salida de errores iría a `/dev/null`). Al informar de un fallo, adjunta las últimas líneas. Desde un terminal (`grepleo`) los errores salen en él. |
+| La tilde queda flotando y se pierde la letra (IBus y GTK 4) | Corregido en la 0.1.1: actualiza. |
+| No puedo escribir en japonés, chino o coreano | Si la sesión usa `GTK_IM_MODULE=ibus`, Grepleo usa el método de entrada integrado de GTK, así que dentro de la aplicación no funcionan los motores de IBus. Tildes, ñ, Compose y el cambio de distribución sí. |
 | Tema o iconos raros | **Preferencias → Tema** (Sistema, Claro, Oscuro). |
 
 Para informar de un fallo, abre un [issue](https://github.com/seguidodoblado/grepleo/issues) con la versión

@@ -3,7 +3,7 @@
 ```
 grepleo/
 ├── src/grepleo/
-│   ├── __init__.py          # Version
+│   ├── __init__.py          # Version and input method (IBus → simple)
 │   ├── __main__.py          # Startup: language from Settings → $LANGUAGE, i18n.install() and the interface
 │   ├── settings.py          # settings.json: language, theme and maximum spend
 │   ├── models.py            # Job, Evaluation, CriterionResult and the enums (work mode, fit, state…)
