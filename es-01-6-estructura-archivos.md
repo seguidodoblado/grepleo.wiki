@@ -60,7 +60,6 @@ grepleo/
 ├── docs/                    # screenshot.png (captura del README)
 ├── debian/                  # changelog, control, copyright, postinst, rules, lanzador, .desktop y manuales
 ├── build-deb.sh, i18n-extract.sh, i18n-compile.sh
-├── packaging/windows/       # PRUEBA-MSYS2.md: guía para probar la viabilidad en Windows (sin instalador)
 ├── .github/                 # workflows/ (ci.yml y cd.yml) y PULL_REQUEST_TEMPLATE.md
 ├── pyproject.toml
 ├── README.md, CHANGELOG.md, PRIVACY.md   # README y PRIVACY, con español e inglés en el mismo fichero
